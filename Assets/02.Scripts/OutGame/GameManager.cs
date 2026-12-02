@@ -1,25 +1,73 @@
 using System;
 using UnityEngine;
 
-public class GameManager : MonoBehaviour
+public class GameManager : SingletonBehaviour<GameManager>
 {
-    private static GameManager _instance;
-    public static GameManager Instance => _instance;
+    public event Action OnCurrencyChanged;
 
     [SerializeField] private double _clickPower = 1f;
     [SerializeField] private double _autoPower = 1f;
 
+    private double _gold;
+    private double _gem;
+
+    public double Gold => _gold;
+    public double Gem => _gem;
+
     public double ClickPower => _clickPower;
     public double AutoPower => _autoPower;
 
-    public void Start()
+    public void AddGold(double amount)
     {
-        if (_instance != null || _instance != this)
+        if (amount <= 0)
         {
-            Destroy(gameObject);
+            Debug.LogError($"AddGold: 0 이하의 값은 추가할 수 없습니다. (amount: {amount})");
             return;
         }
 
-        _instance = this;
+        _gold += amount;
+        OnCurrencyChanged?.Invoke();
+    }
+
+    public bool ConsumeGold(double amount)
+    {
+        if (amount <= 0)
+        {
+            Debug.LogError($"ConsumeGold: 0 이하의 값은 소비할 수 없습니다. (amount: {amount})");
+            return false;
+        }
+
+        if (_gold < amount) return false;
+
+        _gold -= amount;
+        OnCurrencyChanged?.Invoke();
+        return true;
+    }
+
+    public void AddGem(double amount)
+    {
+        if (amount <= 0)
+        {
+            Debug.LogError($"AddGem: 0 이하의 값은 추가할 수 없습니다. (amount: {amount})");
+            return;
+        }
+
+        _gem += amount;
+        OnCurrencyChanged?.Invoke();
+    }
+
+    public bool ConsumeGem(double amount)
+    {
+        if (amount <= 0)
+        {
+            Debug.LogError($"ConsumeGem: 0 이하의 값은 소비할 수 없습니다. (amount: {amount})");
+            return false;
+        }
+
+        if (_gem < amount) return false;
+
+        _gem -= amount;
+        OnCurrencyChanged?.Invoke();
+        return true;
     }
 }
