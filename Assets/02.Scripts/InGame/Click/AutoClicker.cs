@@ -22,7 +22,7 @@ public class AutoClicker : MonoBehaviour
         if (_elapsed >= _interval)
         {
             _elapsed = 0f;
-            _capybara.Hit(1);
+            _capybara.Hit(GameManager.Instance.AutoPower);
         }
     }
 }
