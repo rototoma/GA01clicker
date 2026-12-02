@@ -174,7 +174,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5172437073193110396, guid: 4ced09bd9296043bdb27a59093ee7ae1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1143954896}
   m_SourcePrefab: {fileID: 100100000, guid: 4ced09bd9296043bdb27a59093ee7ae1, type: 3}
 --- !u!4 &221138453 stripped
 Transform:
@@ -499,6 +502,64 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &890885563
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 890885565}
+  - component: {fileID: 890885564}
+  - component: {fileID: 890885566}
+  m_Layer: 0
+  m_Name: Clicker
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &890885564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890885563}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d059337987006645bcda48b4177c9cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Clicker
+--- !u!4 &890885565
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890885563}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &890885566
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890885563}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81d15728757bd28438b752c5761551bb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AutoClicker
+  interval: 1
 --- !u!1 &1105667315
 GameObject:
   m_ObjectHideFlags: 0
@@ -690,6 +751,23 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8889143903613154125, guid: 5e68cec84a4184bc8be17f2a1583fea6, type: 3}
   m_PrefabInstance: {fileID: 1109686872}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1143954894 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5172437073193110396, guid: 4ced09bd9296043bdb27a59093ee7ae1, type: 3}
+  m_PrefabInstance: {fileID: 221138452}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1143954896
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1143954894}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20b536930015bbc44a025848e37af792, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Capybara
 --- !u!1001 &1164815845
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1604,3 +1682,4 @@ SceneRoots:
   - {fileID: 651800446}
   - {fileID: 256639424}
   - {fileID: 1442300139}
+  - {fileID: 890885565}
