@@ -10,7 +10,7 @@
 .gemini/
 gha-creds-*.json
 
-# Claude.md
+# Claude.md 로컬파일
 CLAUDE.local.md
 
 
