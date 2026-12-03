@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 00cc7120e21d5e849b5d8ef923ea6d91
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5831539292385957391
+    second: hamster_trio_cinnamon_sesame_milktea_0
+  - first:
+      213: 4291654142080012355
+    second: hamster_trio_cinnamon_sesame_milktea_1
+  - first:
+      213: 8505159969514303743
+    second: hamster_trio_cinnamon_sesame_milktea_2
+  - first:
+      213: -8058303728986943138
+    second: hamster_trio_cinnamon_sesame_milktea_3
+  - first:
+      213: 6479002472366995284
+    second: hamster_trio_cinnamon_sesame_milktea_4
+  - first:
+      213: 5264984378587855049
+    second: hamster_trio_cinnamon_sesame_milktea_5
+  - first:
+      213: -2822547937544564149
+    second: hamster_trio_cinnamon_sesame_milktea_6
+  - first:
+      213: -5084794065194723795
+    second: hamster_trio_cinnamon_sesame_milktea_7
+  - first:
+      213: -6143200834186344833
+    second: hamster_trio_cinnamon_sesame_milktea_8
+  - first:
+      213: -2665052531764111371
+    second: hamster_trio_cinnamon_sesame_milktea_9
+  - first:
+      213: 3820883437056565155
+    second: hamster_trio_cinnamon_sesame_milktea_10
+  - first:
+      213: -7232757255592421718
+    second: hamster_trio_cinnamon_sesame_milktea_11
+  - first:
+      213: -5333817504184052441
+    second: hamster_trio_cinnamon_sesame_milktea_12
+  - first:
+      213: -7557862928428494427
+    second: hamster_trio_cinnamon_sesame_milktea_13
+  - first:
+      213: 6334676321284020881
+    second: hamster_trio_cinnamon_sesame_milktea_14
+  - first:
+      213: -8707900312823891672
+    second: hamster_trio_cinnamon_sesame_milktea_15
+  - first:
+      213: -8508536244557988879
+    second: hamster_trio_cinnamon_sesame_milktea_16
+  - first:
+      213: 2406205284031262345
+    second: hamster_trio_cinnamon_sesame_milktea_17
+  - first:
+      213: -3642568501608501163
+    second: hamster_trio_cinnamon_sesame_milktea_18
+  - first:
+      213: -7134574549681694034
+    second: hamster_trio_cinnamon_sesame_milktea_19
+  - first:
+      213: 1445147778615264776
+    second: hamster_trio_cinnamon_sesame_milktea_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 595
+        width: 225
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06d560f61acde050800000000000000
+      internalID: 5831539292385957391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_1
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 608
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340538d34b40f8b30800000000000000
+      internalID: 4291654142080012355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_2
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 647
+        width: 345
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0b5c41ee5680670800000000000000
+      internalID: 8505159969514303743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_3
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 643
+        width: 279
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51178504772b2090800000000000000
+      internalID: -8058303728986943138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_4
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 679
+        width: 137
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457ff40eb6a0ae950800000000000000
+      internalID: 6479002472366995284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_5
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 693
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8b5b1b56bf01940800000000000000
+      internalID: 5264984378587855049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_6
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 649
+        width: 83
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b421525fa9b44d8d0800000000000000
+      internalID: -2822547937544564149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_7
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 595
+        width: 201
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26dd04fcbe2f69b0800000000000000
+      internalID: -5084794065194723795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_8
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 724
+        width: 139
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76807ea367febaa0800000000000000
+      internalID: -6143200834186344833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_9
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 627
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7d178a7d4d30bd0800000000000000
+      internalID: -2665052531764111371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_10
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 612
+        width: 103
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af1ee9fd31860530800000000000000
+      internalID: 3820883437056565155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_11
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 585
+        width: 59
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6d8c9c89510ab90800000000000000
+      internalID: -7232757255592421718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_12
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 625
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725595e5d397af5b0800000000000000
+      internalID: -5333817504184052441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_13
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 625
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a11de9b5b31d1790800000000000000
+      internalID: -7557862928428494427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_14
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 611
+        height: 608
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a56393d8a49e750800000000000000
+      internalID: 6334676321284020881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_15
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 573
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8297e9a4dc2572780800000000000000
+      internalID: -8707900312823891672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_16
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 0
+        width: 627
+        height: 618
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbb590ad5b9be980800000000000000
+      internalID: -8508536244557988879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_17
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 15
+        width: 607
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ee95b05fe846120800000000000000
+      internalID: 2406205284031262345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_18
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 577
+        width: 51
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55039973f3ff27dc0800000000000000
+      internalID: -3642568501608501163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_19
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 41
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa1ea66f36ecfc90800000000000000
+      internalID: -7134574549681694034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_trio_cinnamon_sesame_milktea_20
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 39
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806ce487f323e0410800000000000000
+      internalID: 1445147778615264776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hamster_trio_cinnamon_sesame_milktea_0: 5831539292385957391
+      hamster_trio_cinnamon_sesame_milktea_1: 4291654142080012355
+      hamster_trio_cinnamon_sesame_milktea_10: 3820883437056565155
+      hamster_trio_cinnamon_sesame_milktea_11: -7232757255592421718
+      hamster_trio_cinnamon_sesame_milktea_12: -5333817504184052441
+      hamster_trio_cinnamon_sesame_milktea_13: -7557862928428494427
+      hamster_trio_cinnamon_sesame_milktea_14: 6334676321284020881
+      hamster_trio_cinnamon_sesame_milktea_15: -8707900312823891672
+      hamster_trio_cinnamon_sesame_milktea_16: -8508536244557988879
+      hamster_trio_cinnamon_sesame_milktea_17: 2406205284031262345
+      hamster_trio_cinnamon_sesame_milktea_18: -3642568501608501163
+      hamster_trio_cinnamon_sesame_milktea_19: -7134574549681694034
+      hamster_trio_cinnamon_sesame_milktea_2: 8505159969514303743
+      hamster_trio_cinnamon_sesame_milktea_20: 1445147778615264776
+      hamster_trio_cinnamon_sesame_milktea_3: -8058303728986943138
+      hamster_trio_cinnamon_sesame_milktea_4: 6479002472366995284
+      hamster_trio_cinnamon_sesame_milktea_5: 5264984378587855049
+      hamster_trio_cinnamon_sesame_milktea_6: -2822547937544564149
+      hamster_trio_cinnamon_sesame_milktea_7: -5084794065194723795
+      hamster_trio_cinnamon_sesame_milktea_8: -6143200834186344833
+      hamster_trio_cinnamon_sesame_milktea_9: -2665052531764111371
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
