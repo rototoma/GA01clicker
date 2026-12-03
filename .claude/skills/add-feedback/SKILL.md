@@ -12,14 +12,14 @@ description: IFeedback을 구현하는 새 피드백 컴포넌트(<이름>Feedba
 작업 전에 아래를 읽는다. 읽지 않고 파일을 만들지 않는다.
 
 - `CLAUDE.md`와 `.editorconfig` (C# 규칙, pre-commit 검사)
-- `Assets/02.Scripts/InGame/Feedback/IFeedback.cs`: 재생 메서드의 이름과 매개변수를 확인한다. 현재 `Play()`이며 매개변수가 없다. 시그니처가 바뀌었다면 바뀐 쪽을 따른다.
+- `Assets/02.Scripts/InGame/Feedback/IFeedback.cs`: 재생 메서드의 이름과 매개변수를 확인한다. 현재 `Play(ClickInfo clickInfo)`이며, `ClickInfo`(`Click/ClickInfo.cs`)에는 `Damage`, `HitPosition`, `ClickType`이 있다. 시그니처가 바뀌었다면 바뀐 쪽을 따른다.
 - 같은 폴더의 `FeedbackContainer.cs`: 있을 때만 읽는다. 현재는 없다.
 - 같은 폴더의 기존 피드백(`ScaleFeedback.cs`, `FlashFeedback.cs`, `SoundFeedback.cs` 등): 주석, 필드, `[Header]` 스타일을 맞춘다.
 - `Assets/02.Scripts/InGame/Capybara/Capybara.cs`: 피드백을 어떻게 모아 재생하는지 확인한다. 현재는 `GetComponentsInChildren<IFeedback>()`로 찾는다.
 
 ## 작업 순서
 
-1. 재생 메서드의 매개변수와, 새 연출에 필요한 참조(Transform, Renderer, 프리팹, 카메라 등)와 조절값(세기, 시간, 색 등)을 정리한다.
+1. 새 연출에 필요한 값이 `ClickInfo`에 있는지(대미지 숫자는 `Damage`·`HitPosition`, 클릭 종류별 연출은 `ClickType`)와, 새 연출에 필요한 참조(Transform, Renderer, 프리팹, 카메라 등)와 조절값(세기, 시간, 색 등)을 정리한다.
 2. 아래 파일을 바꿔야만 연출이 성립하면 **파일을 만들기 전에 멈추고** 이유를 사용자에게 알린다. 마음대로 고치지 않는다.
    - `Capybara`, `FeedbackContainer`, `IFeedback`, `GameManager`, 기존 피드백
 3. `Assets/02.Scripts/InGame/Feedback/<이름>Feedback.cs` 하나만 만든다. `.meta`는 Unity가 만든다.
@@ -31,6 +31,7 @@ description: IFeedback을 구현하는 새 피드백 컴포넌트(<이름>Feedba
 ## 구현 규칙
 
 - `public class <이름>Feedback : MonoBehaviour, IFeedback`로 선언한다. 파일명과 클래스명이 같아야 한다.
+- 재생 메서드는 `public void Play(ClickInfo clickInfo)`로 구현한다. 값이 필요 없는 연출도 시그니처는 그대로 둔다.
 - 재생 메서드는 연출만 한다. 골드나 게임 데이터를 바꾸지 않는다. 다른 피드백, `Capybara`, `GameManager`를 참조하지 않는다.
 - 조절값은 기본값을 둔 `[SerializeField] private` 필드로 둔다. `[Header]`로 묶는다.
 - 고정된 참조는 `Awake`에서 한 번만 찾고 필드에 저장한다. 재생할 때마다 찾지 않는다.

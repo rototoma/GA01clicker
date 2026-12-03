@@ -4,6 +4,11 @@
 
 2D 모바일 클리커 게임을 만드는 개인 프로젝트이다. Unity 6.3(6000.3.22f1)과 C#을 사용한다.
 
+## 인게임 코드 작업
+
+- 인게임 관련 코드(`Assets/02.Scripts/InGame/` 아래의 클릭, 카피바라, 피드백 연출 등)를 작성·수정할 때만 `.claude/rules/ingame.md`를 읽고 따른다.
+- 인게임과 관련 없는 작업(UI, 아웃게임, 설정, 문서 등)에서는 `.claude/rules/ingame.md`를 읽지 않는다.
+
 ## C# 작업 완료 전 필수 검사
 
 - `Assets/02.Scripts/`의 C#을 추가·수정하기 전에 `.editorconfig`을 읽고 팀 규칙을 따른다.
