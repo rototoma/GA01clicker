@@ -3,8 +3,8 @@ using UnityEngine;
 // 클릭으로 맞는 카피바라. 맞으면 대미지만큼 골드를 올리고, 움찔하며 빨갛게 번쩍인다.
 public class Capybara : MonoBehaviour
 {
-    private ScaleFeedback _scaleFeedback;
-    private FlashFeedback _flashFeedback;
+    private IFeedback _scaleFeedback;
+    private IFeedback _flashFeedback;
 
     private void Awake()
     {
@@ -25,7 +25,7 @@ public class Capybara : MonoBehaviour
         GameManager.Instance.AddGold(damage);
 
         // 움찔과 번쩍임 연출을 재생한다.
-        _scaleFeedback.PlayScale();
-        _flashFeedback.PlayFlash();
+        _scaleFeedback.Play();
+        _flashFeedback.Play();
     }
 }
