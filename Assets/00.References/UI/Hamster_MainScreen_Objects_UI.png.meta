@@ -1,0 +1,5603 @@
+fileFormatVersion: 2
+guid: badaec0af9364914ab6d81a6bd075b25
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4232018728371431219
+    second: Hamster_MainScreen_Objects_UI_0
+  - first:
+      213: -5214908340953329842
+    second: Hamster_MainScreen_Objects_UI_1
+  - first:
+      213: 135911549720906725
+    second: Hamster_MainScreen_Objects_UI_2
+  - first:
+      213: -631784872847249715
+    second: Hamster_MainScreen_Objects_UI_3
+  - first:
+      213: -535239546631939487
+    second: Hamster_MainScreen_Objects_UI_4
+  - first:
+      213: -5351226881966199963
+    second: Hamster_MainScreen_Objects_UI_5
+  - first:
+      213: 5340500077026515401
+    second: Hamster_MainScreen_Objects_UI_6
+  - first:
+      213: -3395762689381652078
+    second: Hamster_MainScreen_Objects_UI_7
+  - first:
+      213: 5672204541323180003
+    second: Hamster_MainScreen_Objects_UI_8
+  - first:
+      213: 313563548652402332
+    second: Hamster_MainScreen_Objects_UI_9
+  - first:
+      213: 2391598639101206530
+    second: Hamster_MainScreen_Objects_UI_10
+  - first:
+      213: -6519084727736833261
+    second: Hamster_MainScreen_Objects_UI_11
+  - first:
+      213: 7924498235808826753
+    second: Hamster_MainScreen_Objects_UI_12
+  - first:
+      213: -935263595210383928
+    second: Hamster_MainScreen_Objects_UI_13
+  - first:
+      213: 8916866217544279304
+    second: Hamster_MainScreen_Objects_UI_14
+  - first:
+      213: -5620422220620022225
+    second: Hamster_MainScreen_Objects_UI_15
+  - first:
+      213: 4141120132795974718
+    second: Hamster_MainScreen_Objects_UI_16
+  - first:
+      213: 2150307498571540173
+    second: Hamster_MainScreen_Objects_UI_17
+  - first:
+      213: -5375452174279265494
+    second: Hamster_MainScreen_Objects_UI_18
+  - first:
+      213: 6547285941558873808
+    second: Hamster_MainScreen_Objects_UI_19
+  - first:
+      213: 476570060154880383
+    second: Hamster_MainScreen_Objects_UI_20
+  - first:
+      213: 116977713470075267
+    second: Hamster_MainScreen_Objects_UI_21
+  - first:
+      213: 7066259162263950993
+    second: Hamster_MainScreen_Objects_UI_22
+  - first:
+      213: 2508084713591377187
+    second: Hamster_MainScreen_Objects_UI_23
+  - first:
+      213: -7141177693629203788
+    second: Hamster_MainScreen_Objects_UI_24
+  - first:
+      213: -2137120811534829210
+    second: Hamster_MainScreen_Objects_UI_25
+  - first:
+      213: -7512090035946941040
+    second: Hamster_MainScreen_Objects_UI_26
+  - first:
+      213: -3490021285763739456
+    second: Hamster_MainScreen_Objects_UI_27
+  - first:
+      213: 904907588562350762
+    second: Hamster_MainScreen_Objects_UI_28
+  - first:
+      213: 7479337470239529924
+    second: Hamster_MainScreen_Objects_UI_29
+  - first:
+      213: 7125541492217572671
+    second: Hamster_MainScreen_Objects_UI_30
+  - first:
+      213: 1731013718887622208
+    second: Hamster_MainScreen_Objects_UI_31
+  - first:
+      213: -2690008250899359621
+    second: Hamster_MainScreen_Objects_UI_32
+  - first:
+      213: -8191222071089197749
+    second: Hamster_MainScreen_Objects_UI_33
+  - first:
+      213: -8571969213532116223
+    second: Hamster_MainScreen_Objects_UI_34
+  - first:
+      213: 8048528352178442726
+    second: Hamster_MainScreen_Objects_UI_35
+  - first:
+      213: 7930410143622985196
+    second: Hamster_MainScreen_Objects_UI_36
+  - first:
+      213: 6103590335542614333
+    second: Hamster_MainScreen_Objects_UI_37
+  - first:
+      213: -8649327328058804387
+    second: Hamster_MainScreen_Objects_UI_38
+  - first:
+      213: 8452643015995685579
+    second: Hamster_MainScreen_Objects_UI_39
+  - first:
+      213: 3240638208969531142
+    second: Hamster_MainScreen_Objects_UI_40
+  - first:
+      213: 6244088030219873120
+    second: Hamster_MainScreen_Objects_UI_41
+  - first:
+      213: -5039950997773867308
+    second: Hamster_MainScreen_Objects_UI_42
+  - first:
+      213: 8242409286304295550
+    second: Hamster_MainScreen_Objects_UI_43
+  - first:
+      213: -276411629187713369
+    second: Hamster_MainScreen_Objects_UI_44
+  - first:
+      213: 7209333475318328586
+    second: Hamster_MainScreen_Objects_UI_45
+  - first:
+      213: -3183015198183588803
+    second: Hamster_MainScreen_Objects_UI_46
+  - first:
+      213: 6759528878145471362
+    second: Hamster_MainScreen_Objects_UI_47
+  - first:
+      213: 4452894836359526183
+    second: Hamster_MainScreen_Objects_UI_48
+  - first:
+      213: 7559793233969284693
+    second: Hamster_MainScreen_Objects_UI_49
+  - first:
+      213: -3831478167636114757
+    second: Hamster_MainScreen_Objects_UI_50
+  - first:
+      213: -6495813430515558904
+    second: Hamster_MainScreen_Objects_UI_51
+  - first:
+      213: 2406674277961980560
+    second: Hamster_MainScreen_Objects_UI_52
+  - first:
+      213: 5291672434013200278
+    second: Hamster_MainScreen_Objects_UI_53
+  - first:
+      213: -8704829183624423355
+    second: Hamster_MainScreen_Objects_UI_54
+  - first:
+      213: 2294973093403177772
+    second: Hamster_MainScreen_Objects_UI_55
+  - first:
+      213: 3051618097993956044
+    second: Hamster_MainScreen_Objects_UI_56
+  - first:
+      213: -5892352721814731750
+    second: Hamster_MainScreen_Objects_UI_57
+  - first:
+      213: -5963860457873260853
+    second: Hamster_MainScreen_Objects_UI_58
+  - first:
+      213: -7581414925972479464
+    second: Hamster_MainScreen_Objects_UI_59
+  - first:
+      213: -4347802026996060931
+    second: Hamster_MainScreen_Objects_UI_60
+  - first:
+      213: 1510151883027926660
+    second: Hamster_MainScreen_Objects_UI_61
+  - first:
+      213: -6857856378055499701
+    second: Hamster_MainScreen_Objects_UI_62
+  - first:
+      213: -7862227455404335780
+    second: Hamster_MainScreen_Objects_UI_63
+  - first:
+      213: -1464139878898001875
+    second: Hamster_MainScreen_Objects_UI_64
+  - first:
+      213: -1732613257440504648
+    second: Hamster_MainScreen_Objects_UI_65
+  - first:
+      213: -7425175878792559432
+    second: Hamster_MainScreen_Objects_UI_66
+  - first:
+      213: 662564400941613730
+    second: Hamster_MainScreen_Objects_UI_67
+  - first:
+      213: 6703354352490138841
+    second: Hamster_MainScreen_Objects_UI_68
+  - first:
+      213: -2724042844722942459
+    second: Hamster_MainScreen_Objects_UI_69
+  - first:
+      213: 4263331713798289096
+    second: Hamster_MainScreen_Objects_UI_70
+  - first:
+      213: 4336390969387467927
+    second: Hamster_MainScreen_Objects_UI_71
+  - first:
+      213: 587241095418421945
+    second: Hamster_MainScreen_Objects_UI_72
+  - first:
+      213: -3881952649249238966
+    second: Hamster_MainScreen_Objects_UI_73
+  - first:
+      213: 611872731620770184
+    second: Hamster_MainScreen_Objects_UI_74
+  - first:
+      213: -3649619656426373401
+    second: Hamster_MainScreen_Objects_UI_75
+  - first:
+      213: 390471013777859844
+    second: Hamster_MainScreen_Objects_UI_76
+  - first:
+      213: -4653786517817726131
+    second: Hamster_MainScreen_Objects_UI_77
+  - first:
+      213: 2741457134546157579
+    second: Hamster_MainScreen_Objects_UI_78
+  - first:
+      213: -5930987525530384965
+    second: Hamster_MainScreen_Objects_UI_79
+  - first:
+      213: 4096033884263972899
+    second: Hamster_MainScreen_Objects_UI_80
+  - first:
+      213: -7607257444560730788
+    second: Hamster_MainScreen_Objects_UI_81
+  - first:
+      213: 4101580303494177291
+    second: Hamster_MainScreen_Objects_UI_82
+  - first:
+      213: -5501778424031687729
+    second: Hamster_MainScreen_Objects_UI_83
+  - first:
+      213: 3536370342976904617
+    second: Hamster_MainScreen_Objects_UI_84
+  - first:
+      213: -2510089564984672729
+    second: Hamster_MainScreen_Objects_UI_85
+  - first:
+      213: -5049989574011957873
+    second: Hamster_MainScreen_Objects_UI_86
+  - first:
+      213: 2396317453853025719
+    second: Hamster_MainScreen_Objects_UI_87
+  - first:
+      213: 2874992652636140721
+    second: Hamster_MainScreen_Objects_UI_88
+  - first:
+      213: 1306604964452541014
+    second: Hamster_MainScreen_Objects_UI_89
+  - first:
+      213: -8991443704577693529
+    second: Hamster_MainScreen_Objects_UI_90
+  - first:
+      213: -2102541912263790601
+    second: Hamster_MainScreen_Objects_UI_91
+  - first:
+      213: -5876641539023856275
+    second: Hamster_MainScreen_Objects_UI_92
+  - first:
+      213: 1234388012635984652
+    second: Hamster_MainScreen_Objects_UI_93
+  - first:
+      213: -8905305961519307023
+    second: Hamster_MainScreen_Objects_UI_94
+  - first:
+      213: 4300390492924245743
+    second: Hamster_MainScreen_Objects_UI_95
+  - first:
+      213: 1873218114906165968
+    second: Hamster_MainScreen_Objects_UI_96
+  - first:
+      213: 3796955504044303846
+    second: Hamster_MainScreen_Objects_UI_97
+  - first:
+      213: 2861984828860424029
+    second: Hamster_MainScreen_Objects_UI_98
+  - first:
+      213: -8195845458801961745
+    second: Hamster_MainScreen_Objects_UI_99
+  - first:
+      213: 5082111098959673491
+    second: Hamster_MainScreen_Objects_UI_100
+  - first:
+      213: 2164345751661328516
+    second: Hamster_MainScreen_Objects_UI_101
+  - first:
+      213: -8240229852137423145
+    second: Hamster_MainScreen_Objects_UI_102
+  - first:
+      213: 1350934695458535231
+    second: Hamster_MainScreen_Objects_UI_103
+  - first:
+      213: 3663094879731070034
+    second: Hamster_MainScreen_Objects_UI_104
+  - first:
+      213: -7503518152111447546
+    second: Hamster_MainScreen_Objects_UI_105
+  - first:
+      213: 7600560582316054322
+    second: Hamster_MainScreen_Objects_UI_106
+  - first:
+      213: -2854872074799856390
+    second: Hamster_MainScreen_Objects_UI_107
+  - first:
+      213: 1172794197454796594
+    second: Hamster_MainScreen_Objects_UI_108
+  - first:
+      213: -1548545808613527336
+    second: Hamster_MainScreen_Objects_UI_109
+  - first:
+      213: -3369961481640517974
+    second: Hamster_MainScreen_Objects_UI_110
+  - first:
+      213: -70043917008386108
+    second: Hamster_MainScreen_Objects_UI_111
+  - first:
+      213: -8963231145105550071
+    second: Hamster_MainScreen_Objects_UI_112
+  - first:
+      213: 93217084421201865
+    second: Hamster_MainScreen_Objects_UI_113
+  - first:
+      213: -4481227184725388659
+    second: Hamster_MainScreen_Objects_UI_114
+  - first:
+      213: 6268146607785133016
+    second: Hamster_MainScreen_Objects_UI_115
+  - first:
+      213: 4406354826130336279
+    second: Hamster_MainScreen_Objects_UI_116
+  - first:
+      213: 8157556902276813871
+    second: Hamster_MainScreen_Objects_UI_117
+  - first:
+      213: -4791368161785494622
+    second: Hamster_MainScreen_Objects_UI_118
+  - first:
+      213: 115356853855137536
+    second: Hamster_MainScreen_Objects_UI_119
+  - first:
+      213: 489074284258026740
+    second: Hamster_MainScreen_Objects_UI_120
+  - first:
+      213: -5130918483445338659
+    second: Hamster_MainScreen_Objects_UI_121
+  - first:
+      213: 5778677033879783585
+    second: Hamster_MainScreen_Objects_UI_122
+  - first:
+      213: 8233416771294709358
+    second: Hamster_MainScreen_Objects_UI_123
+  - first:
+      213: 1619048562329039924
+    second: Hamster_MainScreen_Objects_UI_124
+  - first:
+      213: -2527684556315963405
+    second: Hamster_MainScreen_Objects_UI_125
+  - first:
+      213: -8830618900867471711
+    second: Hamster_MainScreen_Objects_UI_126
+  - first:
+      213: -4264591931889224031
+    second: Hamster_MainScreen_Objects_UI_127
+  - first:
+      213: 4928296684828944908
+    second: Hamster_MainScreen_Objects_UI_128
+  - first:
+      213: 4447083382293281045
+    second: Hamster_MainScreen_Objects_UI_129
+  - first:
+      213: -3334872245698413317
+    second: Hamster_MainScreen_Objects_UI_130
+  - first:
+      213: 528579362264387505
+    second: Hamster_MainScreen_Objects_UI_131
+  - first:
+      213: 1414081204507564217
+    second: Hamster_MainScreen_Objects_UI_132
+  - first:
+      213: -2823850410787571959
+    second: Hamster_MainScreen_Objects_UI_133
+  - first:
+      213: 3626798132171286316
+    second: Hamster_MainScreen_Objects_UI_134
+  - first:
+      213: 1982523264543551691
+    second: Hamster_MainScreen_Objects_UI_135
+  - first:
+      213: 1964239528143600544
+    second: Hamster_MainScreen_Objects_UI_136
+  - first:
+      213: 281574733260677112
+    second: Hamster_MainScreen_Objects_UI_137
+  - first:
+      213: -1924298079084474517
+    second: Hamster_MainScreen_Objects_UI_138
+  - first:
+      213: -7268049139973003060
+    second: Hamster_MainScreen_Objects_UI_139
+  - first:
+      213: -1658531637256122712
+    second: Hamster_MainScreen_Objects_UI_140
+  - first:
+      213: 7870993619716843721
+    second: Hamster_MainScreen_Objects_UI_141
+  - first:
+      213: -8102549933330312590
+    second: Hamster_MainScreen_Objects_UI_142
+  - first:
+      213: 3843445061088539773
+    second: Hamster_MainScreen_Objects_UI_143
+  - first:
+      213: -4551293228541036564
+    second: Hamster_MainScreen_Objects_UI_144
+  - first:
+      213: 1423814708580749572
+    second: Hamster_MainScreen_Objects_UI_145
+  - first:
+      213: -1323609225329116508
+    second: Hamster_MainScreen_Objects_UI_146
+  - first:
+      213: -5698317615975053315
+    second: Hamster_MainScreen_Objects_UI_147
+  - first:
+      213: -2538630403230818471
+    second: Hamster_MainScreen_Objects_UI_148
+  - first:
+      213: 6027052096782694811
+    second: Hamster_MainScreen_Objects_UI_149
+  - first:
+      213: -2853478130669607978
+    second: Hamster_MainScreen_Objects_UI_150
+  - first:
+      213: -463117501085826159
+    second: Hamster_MainScreen_Objects_UI_151
+  - first:
+      213: -1430335991118877824
+    second: Hamster_MainScreen_Objects_UI_152
+  - first:
+      213: 9147453368937647730
+    second: Hamster_MainScreen_Objects_UI_153
+  - first:
+      213: 2929606707301916324
+    second: Hamster_MainScreen_Objects_UI_154
+  - first:
+      213: 6842211877132183394
+    second: Hamster_MainScreen_Objects_UI_155
+  - first:
+      213: 6835517223516018892
+    second: Hamster_MainScreen_Objects_UI_156
+  - first:
+      213: -8146632066766727916
+    second: Hamster_MainScreen_Objects_UI_157
+  - first:
+      213: 3781578237642220171
+    second: Hamster_MainScreen_Objects_UI_158
+  - first:
+      213: 4446274220307302288
+    second: Hamster_MainScreen_Objects_UI_159
+  - first:
+      213: -1811875618964426017
+    second: Hamster_MainScreen_Objects_UI_160
+  - first:
+      213: -2295894798959517664
+    second: Hamster_MainScreen_Objects_UI_161
+  - first:
+      213: 7591967874541201481
+    second: Hamster_MainScreen_Objects_UI_162
+  - first:
+      213: 7108960987198400606
+    second: Hamster_MainScreen_Objects_UI_163
+  - first:
+      213: 305506451762633880
+    second: Hamster_MainScreen_Objects_UI_164
+  - first:
+      213: 4460399955381391832
+    second: Hamster_MainScreen_Objects_UI_165
+  - first:
+      213: -8159741732642187590
+    second: Hamster_MainScreen_Objects_UI_166
+  - first:
+      213: 6494306734506342053
+    second: Hamster_MainScreen_Objects_UI_167
+  - first:
+      213: 5560890646419615882
+    second: Hamster_MainScreen_Objects_UI_168
+  - first:
+      213: 1382337966296109420
+    second: Hamster_MainScreen_Objects_UI_169
+  - first:
+      213: 5716755360326836144
+    second: Hamster_MainScreen_Objects_UI_170
+  - first:
+      213: -3272177817930659464
+    second: Hamster_MainScreen_Objects_UI_171
+  - first:
+      213: -6928245022353635755
+    second: Hamster_MainScreen_Objects_UI_172
+  - first:
+      213: 3364695335121504566
+    second: Hamster_MainScreen_Objects_UI_173
+  - first:
+      213: 2238507499302045791
+    second: Hamster_MainScreen_Objects_UI_174
+  - first:
+      213: -1737946525741944663
+    second: Hamster_MainScreen_Objects_UI_175
+  - first:
+      213: -8490095198528465532
+    second: Hamster_MainScreen_Objects_UI_176
+  - first:
+      213: -2124535061681637777
+    second: Hamster_MainScreen_Objects_UI_177
+  - first:
+      213: 7696662592256991623
+    second: Hamster_MainScreen_Objects_UI_178
+  - first:
+      213: -1391028067838516680
+    second: Hamster_MainScreen_Objects_UI_179
+  - first:
+      213: 6670123102366447573
+    second: Hamster_MainScreen_Objects_UI_180
+  - first:
+      213: -7525886471351637123
+    second: Hamster_MainScreen_Objects_UI_181
+  - first:
+      213: 5690828158492194293
+    second: Hamster_MainScreen_Objects_UI_182
+  - first:
+      213: -8892445092560563900
+    second: Hamster_MainScreen_Objects_UI_183
+  - first:
+      213: -83924334337027023
+    second: Hamster_MainScreen_Objects_UI_184
+  - first:
+      213: 4621007414631301705
+    second: Hamster_MainScreen_Objects_UI_185
+  - first:
+      213: -569879632880483166
+    second: Hamster_MainScreen_Objects_UI_186
+  - first:
+      213: -8891872546232263180
+    second: Hamster_MainScreen_Objects_UI_187
+  - first:
+      213: -5392575270404315108
+    second: Hamster_MainScreen_Objects_UI_188
+  - first:
+      213: -6114462852362647539
+    second: Hamster_MainScreen_Objects_UI_189
+  - first:
+      213: -6411601972405575853
+    second: Hamster_MainScreen_Objects_UI_190
+  - first:
+      213: -1404788661890691246
+    second: Hamster_MainScreen_Objects_UI_191
+  - first:
+      213: -6052013605481167108
+    second: Hamster_MainScreen_Objects_UI_192
+  - first:
+      213: 5488991028838325085
+    second: Hamster_MainScreen_Objects_UI_193
+  - first:
+      213: 359186516762433903
+    second: Hamster_MainScreen_Objects_UI_194
+  - first:
+      213: 8025106201093385482
+    second: Hamster_MainScreen_Objects_UI_195
+  - first:
+      213: -1176157642808606703
+    second: Hamster_MainScreen_Objects_UI_196
+  - first:
+      213: 6590429500605646085
+    second: Hamster_MainScreen_Objects_UI_197
+  - first:
+      213: -7708196528128222312
+    second: Hamster_MainScreen_Objects_UI_198
+  - first:
+      213: -923605572924950572
+    second: Hamster_MainScreen_Objects_UI_199
+  - first:
+      213: 8602840937189328613
+    second: Hamster_MainScreen_Objects_UI_200
+  - first:
+      213: -5017657937083374514
+    second: Hamster_MainScreen_Objects_UI_201
+  - first:
+      213: -4586410297170937801
+    second: Hamster_MainScreen_Objects_UI_202
+  - first:
+      213: -7141009798279614079
+    second: Hamster_MainScreen_Objects_UI_203
+  - first:
+      213: -8540706920053332550
+    second: Hamster_MainScreen_Objects_UI_204
+  - first:
+      213: 6371191904323302699
+    second: Hamster_MainScreen_Objects_UI_205
+  - first:
+      213: 2760583459203210296
+    second: Hamster_MainScreen_Objects_UI_206
+  - first:
+      213: 5032065528989610441
+    second: Hamster_MainScreen_Objects_UI_207
+  - first:
+      213: 7275555021604216377
+    second: Hamster_MainScreen_Objects_UI_208
+  - first:
+      213: 4904103481557441166
+    second: Hamster_MainScreen_Objects_UI_209
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1341
+        width: 420
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8de948369d445c0800000000000000
+      internalID: -4232018728371431219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_1
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 1466
+        width: 62
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f41416e7ce0a7b0800000000000000
+      internalID: -5214908340953329842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_2
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1442
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ebccf995dad2e100800000000000000
+      internalID: 135911549720906725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_3
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1458
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce697761037b37f0800000000000000
+      internalID: -631784872847249715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_4
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1466
+        width: 108
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a1349d7727298f0800000000000000
+      internalID: -535239546631939487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_5
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1412
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b22ebb08f9cb5b0800000000000000
+      internalID: -5351226881966199963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_6
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1424
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c99c1e56844d1a40800000000000000
+      internalID: 5340500077026515401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_7
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1234
+        width: 248
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299a1e553d3dfd0d0800000000000000
+      internalID: -3395762689381652078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_8
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1315
+        width: 143
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7fcea4af7b7be40800000000000000
+      internalID: 5672204541323180003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_9
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1400
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96ffebd2600a5400800000000000000
+      internalID: 313563548652402332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_10
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 1393
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2006fe08a4aa03120800000000000000
+      internalID: 2391598639101206530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_11
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1396
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b629ecafe8785a0800000000000000
+      internalID: -6519084727736833261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_12
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1313
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1854890e82979fd60800000000000000
+      internalID: 7924498235808826753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_13
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1341
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd512427b64503f0800000000000000
+      internalID: -935263595210383928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_14
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1270
+        width: 183
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805686ec4921fbb70800000000000000
+      internalID: 8916866217544279304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_15
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 1251
+        width: 57
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e3b34c4cf3002b0800000000000000
+      internalID: -5620422220620022225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_16
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1345
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34c587f1d6387930800000000000000
+      internalID: 4141120132795974718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 784
+        width: 432
+        height: 555
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc62732f64d67dd10800000000000000
+      internalID: 2150307498571540173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_18
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 1336
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23bbf45abe8665b0800000000000000
+      internalID: -5375452174279265494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_19
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 1326
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de8685ffd1acda50800000000000000
+      internalID: 6547285941558873808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_20
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1315
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f714e1ad1fd1d9600800000000000000
+      internalID: 476570060154880383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_21
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1287
+        width: 48
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38175025c969f9100800000000000000
+      internalID: 116977713470075267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_22
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1270
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1969799f445601260800000000000000
+      internalID: 7066259162263950993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_23
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1284
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d833432c18ec220800000000000000
+      internalID: 2508084713591377187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_24
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1247
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bab94529b075ec90800000000000000
+      internalID: -7141177693629203788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_25
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1187
+        width: 88
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6693f52e1fb6752e0800000000000000
+      internalID: -2137120811534829210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_26
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 1257
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09591aeb9e1bfb790800000000000000
+      internalID: -7512090035946941040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_27
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 1245
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0108ba124f09fc0800000000000000
+      internalID: -3490021285763739456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_28
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 1203
+        width: 52
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa270da48a0ee8c00800000000000000
+      internalID: 904907588562350762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_29
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1247
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb55ec4dc1fbc760800000000000000
+      internalID: 7479337470239529924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_30
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 1248
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d6fe30c3203e260800000000000000
+      internalID: 7125541492217572671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_31
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 1225
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046ef975ecbc50810800000000000000
+      internalID: 1731013718887622208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_32
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1224
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7816428fbb2baad0800000000000000
+      internalID: -2690008250899359621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_33
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1219
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d8360eceee25e80800000000000000
+      internalID: -8191222071089197749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_34
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 1009
+        width: 344
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b65d1aa6f3a0980800000000000000
+      internalID: -8571969213532116223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_35
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 1201
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e19144b4ed12bf60800000000000000
+      internalID: 8048528352178442726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_36
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 993
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce57dcd220a7e0e60800000000000000
+      internalID: 7930410143622985196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_37
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1008
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39568c621f44b450800000000000000
+      internalID: 6103590335542614333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_38
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 995
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57f9f80f9a67f780800000000000000
+      internalID: -8649327328058804387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_39
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 897
+        width: 59
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcafb9df902dd4570800000000000000
+      internalID: 8452643015995685579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_40
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 959
+        width: 177
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fdf2b084f09fc20800000000000000
+      internalID: 3240638208969531142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_41
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 945
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b268b1bf477a650800000000000000
+      internalID: 6244088030219873120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_42
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 985
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d62054354f7e0ab0800000000000000
+      internalID: -5039950997773867308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_43
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 991
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a6c83639be26270800000000000000
+      internalID: 8242409286304295550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_44
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 991
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6ba76761df92cf0800000000000000
+      internalID: -276411629187713369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_45
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 945
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d6eaf5992bc0460800000000000000
+      internalID: 7209333475318328586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_46
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 863
+        width: 156
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3cf895aa88a3d3d0800000000000000
+      internalID: -3183015198183588803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_47
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 815
+        width: 173
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2830bde73bbaecd50800000000000000
+      internalID: 6759528878145471362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_48
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 947
+        width: 45
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727716fd24cdbcd30800000000000000
+      internalID: 4452894836359526183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_49
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 784
+        width: 181
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556042e84e7c9e860800000000000000
+      internalID: 7559793233969284693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_50
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 831
+        width: 25
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2826518ead3dac0800000000000000
+      internalID: -3831478167636114757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_51
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 834
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80698eae91c3ad5a0800000000000000
+      internalID: -6495813430515558904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_52
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 793
+        width: 84
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a5ef33189366120800000000000000
+      internalID: 2406674277961980560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_53
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 848
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f5511da0ccf6940800000000000000
+      internalID: 5291672434013200278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_54
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 778
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548dc974afb323780800000000000000
+      internalID: -8704829183624423355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_55
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 863
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2330618ed169df10800000000000000
+      internalID: 2294973093403177772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_56
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 806
+        width: 74
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca3511fd76895a20800000000000000
+      internalID: 3051618097993956044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_57
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 818
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a144de42b682a3ea0800000000000000
+      internalID: -5892352721814731750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_58
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 833
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce377ee28c1c3da0800000000000000
+      internalID: -5963860457873260853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_59
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 784
+        width: 62
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812e09afa4769c690800000000000000
+      internalID: -7581414925972479464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_60
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 843
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc2d23971189a3c0800000000000000
+      internalID: -4347802026996060931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_61
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 840
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e44c0f22325f410800000000000000
+      internalID: 1510151883027926660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_62
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 824
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40ea5965fff3d0a0800000000000000
+      internalID: -6857856378055499701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_63
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 815
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d1d4109c1c3e290800000000000000
+      internalID: -7862227455404335780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_64
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 820
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d281dc899845eabe0800000000000000
+      internalID: -1464139878898001875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_65
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 822
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b450211c6584f7e0800000000000000
+      internalID: -1732613257440504648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_66
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 796
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b445c5e0e974f890800000000000000
+      internalID: -7425175878792559432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_67
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 822
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2c1feefc6e13900800000000000000
+      internalID: 662564400941613730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_68
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 808
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc4eb78449170d50800000000000000
+      internalID: 6703354352490138841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_69
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 819
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e285f1771423ad0800000000000000
+      internalID: -2724042844722942459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_70
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 786
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6ba980b956a2b30800000000000000
+      internalID: 4263331713798289096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_71
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 785
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7944d898c94fd2c30800000000000000
+      internalID: 4336390969387467927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_72
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 790
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b22de93aac462800800000000000000
+      internalID: 587241095418421945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_73
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 808
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40dc9a02a8802ac0800000000000000
+      internalID: -3881952649249238966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_74
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 760
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8810100f10fcd7800800000000000000
+      internalID: 611872731620770184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_75
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 784
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee3c6d4242f95dc0800000000000000
+      internalID: -3649619656426373401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_76
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 784
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405e057715b3b6500800000000000000
+      internalID: 390471013777859844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_77
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 750
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4be8f0a1dd6a6fb0800000000000000
+      internalID: -4653786517817726131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_78
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 784
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00859f2dbc9b0620800000000000000
+      internalID: 2741457134546157579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_79
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 790
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb50d7de446e0bda0800000000000000
+      internalID: -5930987525530384965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_80
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 786
+        width: 46
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3208483bd1908d830800000000000000
+      internalID: 4096033884263972899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_81
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 760
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55030eb8a79d6690800000000000000
+      internalID: -7607257444560730788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_82
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 774
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02628f0e8dbbe830800000000000000
+      internalID: 4101580303494177291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_83
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 700
+        width: 61
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbceaa4ca1c5a3b0800000000000000
+      internalID: -5501778424031687729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_84
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 766
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad5d572716b31130800000000000000
+      internalID: 3536370342976904617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_85
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 527
+        width: 359
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e7ca4f6de5a2dd0800000000000000
+      internalID: -2510089564984672729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_86
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 766
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d47990d35dae9b0800000000000000
+      internalID: -5049989574011957873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_87
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 760
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b56afd270e614120800000000000000
+      internalID: 2396317453853025719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_88
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 739
+        width: 82
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b43c30d59606e720800000000000000
+      internalID: 2874992652636140721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_89
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 732
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652a4ffda4ef12210800000000000000
+      internalID: 1306604964452541014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_90
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 770
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a869b2e699f73380800000000000000
+      internalID: -8991443704577693529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_91
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 772
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff6522454542d2e0800000000000000
+      internalID: -2102541912263790601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_92
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 732
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d9d22f7a9f17ea0800000000000000
+      internalID: -5876641539023856275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_93
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 708
+        width: 50
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c031b208b5d612110800000000000000
+      internalID: 1234388012635984652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_94
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 760
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6297b096ff96480800000000000000
+      internalID: -8905305961519307023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_95
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 698
+        width: 65
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6773e6e5e0eab30800000000000000
+      internalID: 4300390492924245743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_96
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 764
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d21fc563f10ff910800000000000000
+      internalID: 1873218114906165968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_97
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 742
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5668ee9ee71b430800000000000000
+      internalID: 3796955504044303846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_98
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 735
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f58c4d900d7b720800000000000000
+      internalID: 2861984828860424029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_99
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 738
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe45c1a8af1824e80800000000000000
+      internalID: -8195845458801961745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_100
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 736
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398bf8a4e19478640800000000000000
+      internalID: 5082111098959673491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_101
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 700
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48836e27efc490e10800000000000000
+      internalID: 2164345751661328516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_102
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 738
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de77cbab92d4ad80800000000000000
+      internalID: -8240229852137423145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_103
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 498
+        width: 299
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f377e8da2fb7fb210800000000000000
+      internalID: 1350934695458535231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_104
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 688
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2543cec926de5d230800000000000000
+      internalID: 3663094879731070034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_105
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 710
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602a3b9fef52ed790800000000000000
+      internalID: -7503518152111447546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_106
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 626
+        width: 128
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237d8c2849d9a7960800000000000000
+      internalID: 7600560582316054322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_107
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 628
+        width: 40
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af44f5649f47168d0800000000000000
+      internalID: -2854872074799856390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_108
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 671
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237beeddb1a964010800000000000000
+      internalID: 1172794197454796594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_109
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 116
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0bb27aac5728ae0800000000000000
+      internalID: -1548545808613527336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_110
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 436
+        width: 216
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae511423ed7b31d0800000000000000
+      internalID: -3369961481640517974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_111
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 596
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7c908bd67270ff0800000000000000
+      internalID: -70043917008386108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_112
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 594
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905144443c43c9380800000000000000
+      internalID: -8963231145105550071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_113
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 594
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf5ce3c17c2b4100800000000000000
+      internalID: 93217084421201865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_114
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 562
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d829e983e9b7fc1c0800000000000000
+      internalID: -4481227184725388659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_115
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 548
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d34a15312eecf650800000000000000
+      internalID: 6268146607785133016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_116
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 542
+        width: 86
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71aa3d55e54862d30800000000000000
+      internalID: 4406354826130336279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_117
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 536
+        width: 70
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24de3338c6753170800000000000000
+      internalID: 8157556902276813871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_118
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 528
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3c8a8ea04a18db0800000000000000
+      internalID: -4791368161785494622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_119
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 512
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f21788274d99100800000000000000
+      internalID: 115356853855137536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_120
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 501
+        width: 30
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f46af5687a89c600800000000000000
+      internalID: 489074284258026740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_121
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 542
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd21c6f2d05bc8b0800000000000000
+      internalID: -5130918483445338659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_122
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 540
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8cc14452cf13050800000000000000
+      internalID: 5778677033879783585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_123
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 528
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66c3c45ee8f24270800000000000000
+      internalID: 8233416771294709358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_124
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 532
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434babfd614087610800000000000000
+      internalID: 1619048562329039924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_125
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 544
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffcb8cc94cdbecd0800000000000000
+      internalID: -2527684556315963405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_126
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 545
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6a1f275e6537580800000000000000
+      internalID: -8830618900867471711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_127
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 445
+        width: 122
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6feb39b3021d4c0800000000000000
+      internalID: -4264591931889224031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_128
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 529
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ae6fe39b3d46440800000000000000
+      internalID: 4928296684828944908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_129
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 535
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519322846c637bd30800000000000000
+      internalID: 4447083382293281045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_130
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 414
+        width: 82
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc36d78c5728b1d0800000000000000
+      internalID: -3334872245698413317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_131
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 510
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf0f532124e55700800000000000000
+      internalID: 528579362264387505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_132
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 500
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8da360d53df9310800000000000000
+      internalID: 1414081204507564217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_133
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 482
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9077a26430bafc8d0800000000000000
+      internalID: -2823850410787571959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_134
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 430
+        width: 92
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27ae148fa9f45230800000000000000
+      internalID: 3626798132171286316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_135
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 466
+        width: 48
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0f01eb766538b10800000000000000
+      internalID: 1982523264543551691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_136
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 486
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abb7c0a171624b10800000000000000
+      internalID: 1964239528143600544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_137
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 205
+        width: 296
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff5ab16aba58e300800000000000000
+      internalID: 281574733260677112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_138
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 488
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f043aa7158b45e0800000000000000
+      internalID: -1924298079084474517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_139
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 482
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc863d1a0d3b22b90800000000000000
+      internalID: -7268049139973003060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_140
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 472
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae0a906346bbf8e0800000000000000
+      internalID: -1658531637256122712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_141
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 279
+        width: 157
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8a69caef26b3d60800000000000000
+      internalID: 7870993619716843721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_142
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 450
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2725bf8c3c5fd8f80800000000000000
+      internalID: -8102549933330312590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_143
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 432
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7479eb6be8a65530800000000000000
+      internalID: 3843445061088539773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_144
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 406
+        width: 23
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7bb242cee86d0c0800000000000000
+      internalID: -4551293228541036564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_145
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 416
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4019eea0fe762c310800000000000000
+      internalID: 1423814708580749572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_146
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 380
+        width: 70
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aaf3de1c6891ade0800000000000000
+      internalID: -1323609225329116508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_147
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 336
+        width: 70
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7c47ab1528be0b0800000000000000
+      internalID: -5698317615975053315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_148
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 282
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f9b673919f4ccd0800000000000000
+      internalID: -2538630403230818471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_149
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 336
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99718703f364a350800000000000000
+      internalID: 6027052096782694811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_150
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 293
+        width: 13
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3a71f22c86668d0800000000000000
+      internalID: -2853478130669607978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_151
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 326
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1934382261da299f0800000000000000
+      internalID: -463117501085826159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_152
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 364
+        width: 64
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b27eb8efc662ce0800000000000000
+      internalID: -1430335991118877824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_153
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 229
+        width: 74
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e8afeaf5842fe70800000000000000
+      internalID: 9147453368937647730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_154
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 408
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae155057cd08a820800000000000000
+      internalID: 2929606707301916324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_155
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 396
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2672c6e537b64fe50800000000000000
+      internalID: 6842211877132183394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_156
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 301
+        width: 58
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc89cbbd2b2acde50800000000000000
+      internalID: 6835517223516018892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_157
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 384
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41510984c4951fe80800000000000000
+      internalID: -8146632066766727916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_158
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 392
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8223091f5dda7430800000000000000
+      internalID: 3781578237642220171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_159
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 304
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097c46398d654bd30800000000000000
+      internalID: 4446274220307302288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_160
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 352
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd23f6a69bcead6e0800000000000000
+      internalID: -1811875618964426017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_161
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 299
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020e95238d75320e0800000000000000
+      internalID: -2295894798959517664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_162
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 304
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948a434de861c5960800000000000000
+      internalID: 7591967874541201481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_163
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 308
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58221c5a5a18a260800000000000000
+      internalID: 7108960987198400606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_164
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 355
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cd6edcf706d3400800000000000000
+      internalID: 305506451762633880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_165
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 269
+        width: 65
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d11da0902686ed30800000000000000
+      internalID: 4460399955381391832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_166
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 384
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab69ee65026c2ce80800000000000000
+      internalID: -8159741732642187590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_167
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 241
+        width: 46
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a67da41199602a50800000000000000
+      internalID: 6494306734506342053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_168
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 241
+        width: 46
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8032ae74904c2d40800000000000000
+      internalID: 5560890646419615882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_169
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 293
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c619d907e0d0f2310800000000000000
+      internalID: 1382337966296109420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_170
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 271
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf571826bef55f40800000000000000
+      internalID: 5716755360326836144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_171
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 293
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87984508c93e692d0800000000000000
+      internalID: -3272177817930659464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_172
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 290
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5564ebd0cdde9df90800000000000000
+      internalID: -6928245022353635755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_173
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 265
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639c453949cc1be20800000000000000
+      internalID: 3364695335121504566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_174
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 277
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5842f2e5b6c01f10800000000000000
+      internalID: 2238507499302045791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_175
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 276
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0f686c7d291e7e0800000000000000
+      internalID: -1737946525741944663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_176
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 283
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485167e366f1d2a80800000000000000
+      internalID: -8490095198528465532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_177
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 245
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f667a9f1e922482e0800000000000000
+      internalID: -2124535061681637777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_178
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 264
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781e38759d900da60800000000000000
+      internalID: 7696662592256991623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_179
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 272
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83223ef975312bce0800000000000000
+      internalID: -1391028067838516680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_180
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 247
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7bdac2f99019c50800000000000000
+      internalID: 6670123102366447573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_181
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 254
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bea2fc02eae8790800000000000000
+      internalID: -7525886471351637123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_182
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 238
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5b7b01f02e9fe40800000000000000
+      internalID: 5690828158492194293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_183
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 14
+        width: 351
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44113417d40b79480800000000000000
+      internalID: -8892445092560563900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_184
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 240
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13494d73347d5def0800000000000000
+      internalID: -83924334337027023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_185
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 245
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9428b8da2cd112040800000000000000
+      internalID: 4621007414631301705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_186
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 259
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4cd654e716718f0800000000000000
+      internalID: -569879632880483166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_187
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 253
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd17c5c709b99480800000000000000
+      internalID: -8891872546232263180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_188
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 207
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18aef6dc59b925b0800000000000000
+      internalID: -5392575270404315108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_189
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 244
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d084a9c7e60152ba0800000000000000
+      internalID: -6114462852362647539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_190
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 249
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f5299e9f96507a0800000000000000
+      internalID: -6411601972405575853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_191
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 241
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f4287a720318ce0800000000000000
+      internalID: -1404788661890691246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_192
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 221
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6c675d0bde20ca0800000000000000
+      internalID: -6052013605481167108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_193
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 223
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5bd6314240dc2c40800000000000000
+      internalID: 5488991028838325085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_194
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 235
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f691cb3eb361cf400800000000000000
+      internalID: 359186516762433903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_195
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 225
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0da4f03297ee5f60800000000000000
+      internalID: 8025106201093385482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_196
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 220
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110488cfad27dafe0800000000000000
+      internalID: -1176157642808606703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_197
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 209
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505cad496b8e57b50800000000000000
+      internalID: 6590429500605646085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_198
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 197
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b9402f81cf60590800000000000000
+      internalID: -7708196528128222312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_199
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 213
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7bc39ff91be23f0800000000000000
+      internalID: -923605572924950572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_200
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 140
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6cb58a04e636770800000000000000
+      internalID: 8602840937189328613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_201
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 0
+        width: 219
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44e9bfd0b2bd5ab0800000000000000
+      internalID: -5017657937083374514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_202
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 99
+        width: 17
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738bee2722cc950c0800000000000000
+      internalID: -4586410297170937801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_203
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 131
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181b5f35c6906ec90800000000000000
+      internalID: -7141009798279614079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_204
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 49
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5208b8e40597980800000000000000
+      internalID: -8540706920053332550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_205
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 17
+        width: 54
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b25f80de7450b6850800000000000000
+      internalID: 6371191904323302699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_206
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 47
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c50aaa7009f4620800000000000000
+      internalID: 2760583459203210296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_207
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 23
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1f9e500fc75d540800000000000000
+      internalID: 5032065528989610441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_208
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 29
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e578e9eb6f7f460800000000000000
+      internalID: 7275555021604216377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_MainScreen_Objects_UI_209
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 30
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8adcf72220ee0440800000000000000
+      internalID: 4904103481557441166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hamster_MainScreen_Objects_UI_0: -4232018728371431219
+      Hamster_MainScreen_Objects_UI_1: -5214908340953329842
+      Hamster_MainScreen_Objects_UI_10: 2391598639101206530
+      Hamster_MainScreen_Objects_UI_100: 5082111098959673491
+      Hamster_MainScreen_Objects_UI_101: 2164345751661328516
+      Hamster_MainScreen_Objects_UI_102: -8240229852137423145
+      Hamster_MainScreen_Objects_UI_103: 1350934695458535231
+      Hamster_MainScreen_Objects_UI_104: 3663094879731070034
+      Hamster_MainScreen_Objects_UI_105: -7503518152111447546
+      Hamster_MainScreen_Objects_UI_106: 7600560582316054322
+      Hamster_MainScreen_Objects_UI_107: -2854872074799856390
+      Hamster_MainScreen_Objects_UI_108: 1172794197454796594
+      Hamster_MainScreen_Objects_UI_109: -1548545808613527336
+      Hamster_MainScreen_Objects_UI_11: -6519084727736833261
+      Hamster_MainScreen_Objects_UI_110: -3369961481640517974
+      Hamster_MainScreen_Objects_UI_111: -70043917008386108
+      Hamster_MainScreen_Objects_UI_112: -8963231145105550071
+      Hamster_MainScreen_Objects_UI_113: 93217084421201865
+      Hamster_MainScreen_Objects_UI_114: -4481227184725388659
+      Hamster_MainScreen_Objects_UI_115: 6268146607785133016
+      Hamster_MainScreen_Objects_UI_116: 4406354826130336279
+      Hamster_MainScreen_Objects_UI_117: 8157556902276813871
+      Hamster_MainScreen_Objects_UI_118: -4791368161785494622
+      Hamster_MainScreen_Objects_UI_119: 115356853855137536
+      Hamster_MainScreen_Objects_UI_12: 7924498235808826753
+      Hamster_MainScreen_Objects_UI_120: 489074284258026740
+      Hamster_MainScreen_Objects_UI_121: -5130918483445338659
+      Hamster_MainScreen_Objects_UI_122: 5778677033879783585
+      Hamster_MainScreen_Objects_UI_123: 8233416771294709358
+      Hamster_MainScreen_Objects_UI_124: 1619048562329039924
+      Hamster_MainScreen_Objects_UI_125: -2527684556315963405
+      Hamster_MainScreen_Objects_UI_126: -8830618900867471711
+      Hamster_MainScreen_Objects_UI_127: -4264591931889224031
+      Hamster_MainScreen_Objects_UI_128: 4928296684828944908
+      Hamster_MainScreen_Objects_UI_129: 4447083382293281045
+      Hamster_MainScreen_Objects_UI_13: -935263595210383928
+      Hamster_MainScreen_Objects_UI_130: -3334872245698413317
+      Hamster_MainScreen_Objects_UI_131: 528579362264387505
+      Hamster_MainScreen_Objects_UI_132: 1414081204507564217
+      Hamster_MainScreen_Objects_UI_133: -2823850410787571959
+      Hamster_MainScreen_Objects_UI_134: 3626798132171286316
+      Hamster_MainScreen_Objects_UI_135: 1982523264543551691
+      Hamster_MainScreen_Objects_UI_136: 1964239528143600544
+      Hamster_MainScreen_Objects_UI_137: 281574733260677112
+      Hamster_MainScreen_Objects_UI_138: -1924298079084474517
+      Hamster_MainScreen_Objects_UI_139: -7268049139973003060
+      Hamster_MainScreen_Objects_UI_14: 8916866217544279304
+      Hamster_MainScreen_Objects_UI_140: -1658531637256122712
+      Hamster_MainScreen_Objects_UI_141: 7870993619716843721
+      Hamster_MainScreen_Objects_UI_142: -8102549933330312590
+      Hamster_MainScreen_Objects_UI_143: 3843445061088539773
+      Hamster_MainScreen_Objects_UI_144: -4551293228541036564
+      Hamster_MainScreen_Objects_UI_145: 1423814708580749572
+      Hamster_MainScreen_Objects_UI_146: -1323609225329116508
+      Hamster_MainScreen_Objects_UI_147: -5698317615975053315
+      Hamster_MainScreen_Objects_UI_148: -2538630403230818471
+      Hamster_MainScreen_Objects_UI_149: 6027052096782694811
+      Hamster_MainScreen_Objects_UI_15: -5620422220620022225
+      Hamster_MainScreen_Objects_UI_150: -2853478130669607978
+      Hamster_MainScreen_Objects_UI_151: -463117501085826159
+      Hamster_MainScreen_Objects_UI_152: -1430335991118877824
+      Hamster_MainScreen_Objects_UI_153: 9147453368937647730
+      Hamster_MainScreen_Objects_UI_154: 2929606707301916324
+      Hamster_MainScreen_Objects_UI_155: 6842211877132183394
+      Hamster_MainScreen_Objects_UI_156: 6835517223516018892
+      Hamster_MainScreen_Objects_UI_157: -8146632066766727916
+      Hamster_MainScreen_Objects_UI_158: 3781578237642220171
+      Hamster_MainScreen_Objects_UI_159: 4446274220307302288
+      Hamster_MainScreen_Objects_UI_16: 4141120132795974718
+      Hamster_MainScreen_Objects_UI_160: -1811875618964426017
+      Hamster_MainScreen_Objects_UI_161: -2295894798959517664
+      Hamster_MainScreen_Objects_UI_162: 7591967874541201481
+      Hamster_MainScreen_Objects_UI_163: 7108960987198400606
+      Hamster_MainScreen_Objects_UI_164: 305506451762633880
+      Hamster_MainScreen_Objects_UI_165: 4460399955381391832
+      Hamster_MainScreen_Objects_UI_166: -8159741732642187590
+      Hamster_MainScreen_Objects_UI_167: 6494306734506342053
+      Hamster_MainScreen_Objects_UI_168: 5560890646419615882
+      Hamster_MainScreen_Objects_UI_169: 1382337966296109420
+      Hamster_MainScreen_Objects_UI_17: 2150307498571540173
+      Hamster_MainScreen_Objects_UI_170: 5716755360326836144
+      Hamster_MainScreen_Objects_UI_171: -3272177817930659464
+      Hamster_MainScreen_Objects_UI_172: -6928245022353635755
+      Hamster_MainScreen_Objects_UI_173: 3364695335121504566
+      Hamster_MainScreen_Objects_UI_174: 2238507499302045791
+      Hamster_MainScreen_Objects_UI_175: -1737946525741944663
+      Hamster_MainScreen_Objects_UI_176: -8490095198528465532
+      Hamster_MainScreen_Objects_UI_177: -2124535061681637777
+      Hamster_MainScreen_Objects_UI_178: 7696662592256991623
+      Hamster_MainScreen_Objects_UI_179: -1391028067838516680
+      Hamster_MainScreen_Objects_UI_18: -5375452174279265494
+      Hamster_MainScreen_Objects_UI_180: 6670123102366447573
+      Hamster_MainScreen_Objects_UI_181: -7525886471351637123
+      Hamster_MainScreen_Objects_UI_182: 5690828158492194293
+      Hamster_MainScreen_Objects_UI_183: -8892445092560563900
+      Hamster_MainScreen_Objects_UI_184: -83924334337027023
+      Hamster_MainScreen_Objects_UI_185: 4621007414631301705
+      Hamster_MainScreen_Objects_UI_186: -569879632880483166
+      Hamster_MainScreen_Objects_UI_187: -8891872546232263180
+      Hamster_MainScreen_Objects_UI_188: -5392575270404315108
+      Hamster_MainScreen_Objects_UI_189: -6114462852362647539
+      Hamster_MainScreen_Objects_UI_19: 6547285941558873808
+      Hamster_MainScreen_Objects_UI_190: -6411601972405575853
+      Hamster_MainScreen_Objects_UI_191: -1404788661890691246
+      Hamster_MainScreen_Objects_UI_192: -6052013605481167108
+      Hamster_MainScreen_Objects_UI_193: 5488991028838325085
+      Hamster_MainScreen_Objects_UI_194: 359186516762433903
+      Hamster_MainScreen_Objects_UI_195: 8025106201093385482
+      Hamster_MainScreen_Objects_UI_196: -1176157642808606703
+      Hamster_MainScreen_Objects_UI_197: 6590429500605646085
+      Hamster_MainScreen_Objects_UI_198: -7708196528128222312
+      Hamster_MainScreen_Objects_UI_199: -923605572924950572
+      Hamster_MainScreen_Objects_UI_2: 135911549720906725
+      Hamster_MainScreen_Objects_UI_20: 476570060154880383
+      Hamster_MainScreen_Objects_UI_200: 8602840937189328613
+      Hamster_MainScreen_Objects_UI_201: -5017657937083374514
+      Hamster_MainScreen_Objects_UI_202: -4586410297170937801
+      Hamster_MainScreen_Objects_UI_203: -7141009798279614079
+      Hamster_MainScreen_Objects_UI_204: -8540706920053332550
+      Hamster_MainScreen_Objects_UI_205: 6371191904323302699
+      Hamster_MainScreen_Objects_UI_206: 2760583459203210296
+      Hamster_MainScreen_Objects_UI_207: 5032065528989610441
+      Hamster_MainScreen_Objects_UI_208: 7275555021604216377
+      Hamster_MainScreen_Objects_UI_209: 4904103481557441166
+      Hamster_MainScreen_Objects_UI_21: 116977713470075267
+      Hamster_MainScreen_Objects_UI_22: 7066259162263950993
+      Hamster_MainScreen_Objects_UI_23: 2508084713591377187
+      Hamster_MainScreen_Objects_UI_24: -7141177693629203788
+      Hamster_MainScreen_Objects_UI_25: -2137120811534829210
+      Hamster_MainScreen_Objects_UI_26: -7512090035946941040
+      Hamster_MainScreen_Objects_UI_27: -3490021285763739456
+      Hamster_MainScreen_Objects_UI_28: 904907588562350762
+      Hamster_MainScreen_Objects_UI_29: 7479337470239529924
+      Hamster_MainScreen_Objects_UI_3: -631784872847249715
+      Hamster_MainScreen_Objects_UI_30: 7125541492217572671
+      Hamster_MainScreen_Objects_UI_31: 1731013718887622208
+      Hamster_MainScreen_Objects_UI_32: -2690008250899359621
+      Hamster_MainScreen_Objects_UI_33: -8191222071089197749
+      Hamster_MainScreen_Objects_UI_34: -8571969213532116223
+      Hamster_MainScreen_Objects_UI_35: 8048528352178442726
+      Hamster_MainScreen_Objects_UI_36: 7930410143622985196
+      Hamster_MainScreen_Objects_UI_37: 6103590335542614333
+      Hamster_MainScreen_Objects_UI_38: -8649327328058804387
+      Hamster_MainScreen_Objects_UI_39: 8452643015995685579
+      Hamster_MainScreen_Objects_UI_4: -535239546631939487
+      Hamster_MainScreen_Objects_UI_40: 3240638208969531142
+      Hamster_MainScreen_Objects_UI_41: 6244088030219873120
+      Hamster_MainScreen_Objects_UI_42: -5039950997773867308
+      Hamster_MainScreen_Objects_UI_43: 8242409286304295550
+      Hamster_MainScreen_Objects_UI_44: -276411629187713369
+      Hamster_MainScreen_Objects_UI_45: 7209333475318328586
+      Hamster_MainScreen_Objects_UI_46: -3183015198183588803
+      Hamster_MainScreen_Objects_UI_47: 6759528878145471362
+      Hamster_MainScreen_Objects_UI_48: 4452894836359526183
+      Hamster_MainScreen_Objects_UI_49: 7559793233969284693
+      Hamster_MainScreen_Objects_UI_5: -5351226881966199963
+      Hamster_MainScreen_Objects_UI_50: -3831478167636114757
+      Hamster_MainScreen_Objects_UI_51: -6495813430515558904
+      Hamster_MainScreen_Objects_UI_52: 2406674277961980560
+      Hamster_MainScreen_Objects_UI_53: 5291672434013200278
+      Hamster_MainScreen_Objects_UI_54: -8704829183624423355
+      Hamster_MainScreen_Objects_UI_55: 2294973093403177772
+      Hamster_MainScreen_Objects_UI_56: 3051618097993956044
+      Hamster_MainScreen_Objects_UI_57: -5892352721814731750
+      Hamster_MainScreen_Objects_UI_58: -5963860457873260853
+      Hamster_MainScreen_Objects_UI_59: -7581414925972479464
+      Hamster_MainScreen_Objects_UI_6: 5340500077026515401
+      Hamster_MainScreen_Objects_UI_60: -4347802026996060931
+      Hamster_MainScreen_Objects_UI_61: 1510151883027926660
+      Hamster_MainScreen_Objects_UI_62: -6857856378055499701
+      Hamster_MainScreen_Objects_UI_63: -7862227455404335780
+      Hamster_MainScreen_Objects_UI_64: -1464139878898001875
+      Hamster_MainScreen_Objects_UI_65: -1732613257440504648
+      Hamster_MainScreen_Objects_UI_66: -7425175878792559432
+      Hamster_MainScreen_Objects_UI_67: 662564400941613730
+      Hamster_MainScreen_Objects_UI_68: 6703354352490138841
+      Hamster_MainScreen_Objects_UI_69: -2724042844722942459
+      Hamster_MainScreen_Objects_UI_7: -3395762689381652078
+      Hamster_MainScreen_Objects_UI_70: 4263331713798289096
+      Hamster_MainScreen_Objects_UI_71: 4336390969387467927
+      Hamster_MainScreen_Objects_UI_72: 587241095418421945
+      Hamster_MainScreen_Objects_UI_73: -3881952649249238966
+      Hamster_MainScreen_Objects_UI_74: 611872731620770184
+      Hamster_MainScreen_Objects_UI_75: -3649619656426373401
+      Hamster_MainScreen_Objects_UI_76: 390471013777859844
+      Hamster_MainScreen_Objects_UI_77: -4653786517817726131
+      Hamster_MainScreen_Objects_UI_78: 2741457134546157579
+      Hamster_MainScreen_Objects_UI_79: -5930987525530384965
+      Hamster_MainScreen_Objects_UI_8: 5672204541323180003
+      Hamster_MainScreen_Objects_UI_80: 4096033884263972899
+      Hamster_MainScreen_Objects_UI_81: -7607257444560730788
+      Hamster_MainScreen_Objects_UI_82: 4101580303494177291
+      Hamster_MainScreen_Objects_UI_83: -5501778424031687729
+      Hamster_MainScreen_Objects_UI_84: 3536370342976904617
+      Hamster_MainScreen_Objects_UI_85: -2510089564984672729
+      Hamster_MainScreen_Objects_UI_86: -5049989574011957873
+      Hamster_MainScreen_Objects_UI_87: 2396317453853025719
+      Hamster_MainScreen_Objects_UI_88: 2874992652636140721
+      Hamster_MainScreen_Objects_UI_89: 1306604964452541014
+      Hamster_MainScreen_Objects_UI_9: 313563548652402332
+      Hamster_MainScreen_Objects_UI_90: -8991443704577693529
+      Hamster_MainScreen_Objects_UI_91: -2102541912263790601
+      Hamster_MainScreen_Objects_UI_92: -5876641539023856275
+      Hamster_MainScreen_Objects_UI_93: 1234388012635984652
+      Hamster_MainScreen_Objects_UI_94: -8905305961519307023
+      Hamster_MainScreen_Objects_UI_95: 4300390492924245743
+      Hamster_MainScreen_Objects_UI_96: 1873218114906165968
+      Hamster_MainScreen_Objects_UI_97: 3796955504044303846
+      Hamster_MainScreen_Objects_UI_98: 2861984828860424029
+      Hamster_MainScreen_Objects_UI_99: -8195845458801961745
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
