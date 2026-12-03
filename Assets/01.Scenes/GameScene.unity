@@ -174,10 +174,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5172437073193110396, guid: 4ced09bd9296043bdb27a59093ee7ae1, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1143954896}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4ced09bd9296043bdb27a59093ee7ae1, type: 3}
 --- !u!4 &221138453 stripped
 Transform:
@@ -798,23 +795,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8889143903613154125, guid: 5e68cec84a4184bc8be17f2a1583fea6, type: 3}
   m_PrefabInstance: {fileID: 1109686872}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1143954894 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5172437073193110396, guid: 4ced09bd9296043bdb27a59093ee7ae1, type: 3}
-  m_PrefabInstance: {fileID: 221138452}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1143954896
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1143954894}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 20b536930015bbc44a025848e37af792, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Capybara
 --- !u!1001 &1164815845
 PrefabInstance:
   m_ObjectHideFlags: 0

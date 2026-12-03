@@ -17,6 +17,11 @@ public class GameManager : SingletonBehaviour<GameManager>
     public double ClickPower => _clickPower;
     public double AutoPower => _autoPower;
 
+    private protected void Awake()
+    {
+        base.Awake();
+    }
+
     public void AddGold(double amount)
     {
         if (amount <= 0)
