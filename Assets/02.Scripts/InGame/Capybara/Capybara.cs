@@ -11,16 +11,16 @@ public class Capybara : MonoBehaviour
         _feedbacks = GetComponentsInChildren<IFeedback>();
     }
 
-    public void Hit(double damage)
+    public void Hit(ClickInfo clickInfo)
     {
         // 대미지가 0 이하면 아무것도 하지 않는다.
-        if (damage <= 0)
+        if (clickInfo.Damage <= 0)
         {
             return;
         }
 
         // 대미지만큼 골드를 올린다.
-        GameManager.Instance.AddGold(damage);
+        GameManager.Instance.AddGold(clickInfo.Damage);
 
         // 움찔과 번쩍임 연출을 재생한다.
         foreach (var feedback in _feedbacks)

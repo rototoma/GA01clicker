@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: a98a880591724db489274de9c83ac309
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8093893424802572524
+    second: hamster_generated_trio_reference_0
+  - first:
+      213: 1068936769589977697
+    second: hamster_generated_trio_reference_1
+  - first:
+      213: 5191782585807868132
+    second: hamster_generated_trio_reference_2
+  - first:
+      213: -5800625978859464535
+    second: hamster_generated_trio_reference_3
+  - first:
+      213: 4047147238949390625
+    second: hamster_generated_trio_reference_4
+  - first:
+      213: -1964122064713887625
+    second: hamster_generated_trio_reference_5
+  - first:
+      213: 9004720751483368893
+    second: hamster_generated_trio_reference_6
+  - first:
+      213: 7328711697341238998
+    second: hamster_generated_trio_reference_7
+  - first:
+      213: -846735102527683389
+    second: hamster_generated_trio_reference_8
+  - first:
+      213: 4660502388815864479
+    second: hamster_generated_trio_reference_9
+  - first:
+      213: -2924330695914469679
+    second: hamster_generated_trio_reference_10
+  - first:
+      213: -2769746636260259609
+    second: hamster_generated_trio_reference_11
+  - first:
+      213: 1738717469814523218
+    second: hamster_generated_trio_reference_12
+  - first:
+      213: -449693016143852840
+    second: hamster_generated_trio_reference_13
+  - first:
+      213: -5028335913674748530
+    second: hamster_generated_trio_reference_14
+  - first:
+      213: 9084021561641986772
+    second: hamster_generated_trio_reference_15
+  - first:
+      213: 248301117074978546
+    second: hamster_generated_trio_reference_16
+  - first:
+      213: 6693313157810359972
+    second: hamster_generated_trio_reference_17
+  - first:
+      213: 6081783237780994361
+    second: hamster_generated_trio_reference_18
+  - first:
+      213: -2529346191839287120
+    second: hamster_generated_trio_reference_19
+  - first:
+      213: 3316702426491659975
+    second: hamster_generated_trio_reference_20
+  - first:
+      213: 9157317197200974367
+    second: hamster_generated_trio_reference_21
+  - first:
+      213: -5256657174003659331
+    second: hamster_generated_trio_reference_22
+  - first:
+      213: 1995140127148628816
+    second: hamster_generated_trio_reference_23
+  - first:
+      213: 4232322216746039230
+    second: hamster_generated_trio_reference_24
+  - first:
+      213: 5282028901651698300
+    second: hamster_generated_trio_reference_25
+  - first:
+      213: 7688998208888343293
+    second: hamster_generated_trio_reference_26
+  - first:
+      213: -4178641713808468347
+    second: hamster_generated_trio_reference_27
+  - first:
+      213: -7536948927023358180
+    second: hamster_generated_trio_reference_28
+  - first:
+      213: -668633247236784268
+    second: hamster_generated_trio_reference_29
+  - first:
+      213: -4430997855692218722
+    second: hamster_generated_trio_reference_30
+  - first:
+      213: 7927925474354132545
+    second: hamster_generated_trio_reference_31
+  - first:
+      213: -4915726534539205641
+    second: hamster_generated_trio_reference_32
+  - first:
+      213: -8543389437439192791
+    second: hamster_generated_trio_reference_33
+  - first:
+      213: -2734637216618372264
+    second: hamster_generated_trio_reference_34
+  - first:
+      213: -271958999246309422
+    second: hamster_generated_trio_reference_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 607
+        width: 185
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417d5cc30d6bcaf80800000000000000
+      internalID: -8093893424802572524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_1
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 0
+        width: 995
+        height: 787
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162a3c61450a5de00800000000000000
+      internalID: 1068936769589977697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_2
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 702
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0132a21caec0840800000000000000
+      internalID: 5191782585807868132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_3
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 726
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8dd2fb769008fa0800000000000000
+      internalID: -5800625978859464535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_4
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 579
+        width: 519
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129084b98fa5a2830800000000000000
+      internalID: 4047147238949390625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_5
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 619
+        width: 43
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770d83573690eb4e0800000000000000
+      internalID: -1964122064713887625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_6
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 708
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db531cd70d137fc70800000000000000
+      internalID: 9004720751483368893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_7
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 701
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de4645a570d4b560800000000000000
+      internalID: 7328711697341238998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_8
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 657
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4cbf219eacf34f0800000000000000
+      internalID: -846735102527683389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_9
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 647
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92aa30fa3e6da040800000000000000
+      internalID: 4660502388815864479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_10
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 657
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d64f30d9b0ba67d0800000000000000
+      internalID: -2924330695914469679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_11
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 659
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8cfdbeb12ef89d0800000000000000
+      internalID: -2769746636260259609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_12
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 611
+        width: 49
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2558f01a35a212810800000000000000
+      internalID: 1738717469814523218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_13
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 597
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da85ca959e52c9f0800000000000000
+      internalID: -449693016143852840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_14
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 627
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8dc316b023c73ab0800000000000000
+      internalID: -5028335913674748530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_15
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 609
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dae8a92b7de01e70800000000000000
+      internalID: 9084021561641986772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_16
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 627
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f63698ec84227300800000000000000
+      internalID: 248301117074978546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_17
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 573
+        width: 73
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae0cb5badc63ec50800000000000000
+      internalID: 6693313157810359972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_18
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 595
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9397cd0d1a5d66450800000000000000
+      internalID: 6081783237780994361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_19
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 581
+        width: 49
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8ae612a05f5ecd0800000000000000
+      internalID: -2529346191839287120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_20
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 587
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c626b4c84b470e20800000000000000
+      internalID: 3316702426491659975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_21
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 585
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f126dba2973551f70800000000000000
+      internalID: 9157317197200974367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_22
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 129
+        width: 615
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdc085b62a9c07b0800000000000000
+      internalID: -5256657174003659331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_23
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 521
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b52dbff5920bb10800000000000000
+      internalID: 1995140127148628816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_24
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 35
+        width: 568
+        height: 545
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb73420e1aa3cba30800000000000000
+      internalID: 4232322216746039230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_25
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 531
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72db48fc498d4940800000000000000
+      internalID: 5282028901651698300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_26
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 306
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa8767022fc4ba60800000000000000
+      internalID: 7688998208888343293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 22
+        width: 93
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58611dc208b7206c0800000000000000
+      internalID: -4178641713808468347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_28
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 25
+        width: 67
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1fd28222e0676790800000000000000
+      internalID: -7536948927023358180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_29
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 0
+        width: 33
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f7f6daa9988b6f0800000000000000
+      internalID: -668633247236784268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_30
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 29
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e92fa3deee182c0800000000000000
+      internalID: -4430997855692218722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_31
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 34
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146f5a80736a50e60800000000000000
+      internalID: 7927925474354132545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_32
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 23
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f324dfe2c4d7cbb0800000000000000
+      internalID: -4915726534539205641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_33
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 67
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921dc9b4298cf6980800000000000000
+      internalID: -8543389437439192791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_34
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 35
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85326e1b0fd9c0ad0800000000000000
+      internalID: -2734637216618372264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hamster_generated_trio_reference_35
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 34
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7f3782bbec93cf0800000000000000
+      internalID: -271958999246309422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hamster_generated_trio_reference_0: -8093893424802572524
+      hamster_generated_trio_reference_1: 1068936769589977697
+      hamster_generated_trio_reference_10: -2924330695914469679
+      hamster_generated_trio_reference_11: -2769746636260259609
+      hamster_generated_trio_reference_12: 1738717469814523218
+      hamster_generated_trio_reference_13: -449693016143852840
+      hamster_generated_trio_reference_14: -5028335913674748530
+      hamster_generated_trio_reference_15: 9084021561641986772
+      hamster_generated_trio_reference_16: 248301117074978546
+      hamster_generated_trio_reference_17: 6693313157810359972
+      hamster_generated_trio_reference_18: 6081783237780994361
+      hamster_generated_trio_reference_19: -2529346191839287120
+      hamster_generated_trio_reference_2: 5191782585807868132
+      hamster_generated_trio_reference_20: 3316702426491659975
+      hamster_generated_trio_reference_21: 9157317197200974367
+      hamster_generated_trio_reference_22: -5256657174003659331
+      hamster_generated_trio_reference_23: 1995140127148628816
+      hamster_generated_trio_reference_24: 4232322216746039230
+      hamster_generated_trio_reference_25: 5282028901651698300
+      hamster_generated_trio_reference_26: 7688998208888343293
+      hamster_generated_trio_reference_27: -4178641713808468347
+      hamster_generated_trio_reference_28: -7536948927023358180
+      hamster_generated_trio_reference_29: -668633247236784268
+      hamster_generated_trio_reference_3: -5800625978859464535
+      hamster_generated_trio_reference_30: -4430997855692218722
+      hamster_generated_trio_reference_31: 7927925474354132545
+      hamster_generated_trio_reference_32: -4915726534539205641
+      hamster_generated_trio_reference_33: -8543389437439192791
+      hamster_generated_trio_reference_34: -2734637216618372264
+      hamster_generated_trio_reference_35: -271958999246309422
+      hamster_generated_trio_reference_4: 4047147238949390625
+      hamster_generated_trio_reference_5: -1964122064713887625
+      hamster_generated_trio_reference_6: 9004720751483368893
+      hamster_generated_trio_reference_7: 7328711697341238998
+      hamster_generated_trio_reference_8: -846735102527683389
+      hamster_generated_trio_reference_9: 4660502388815864479
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: e2b7147ac91b20e4381cdff9f2affb84
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6566925027711949239
+    second: Hamster_Golden_Idle_Walk_v2_0
+  - first:
+      213: 122672029254313031
+    second: Hamster_Golden_Idle_Walk_v2_1
+  - first:
+      213: -3922249476668385732
+    second: Hamster_Golden_Idle_Walk_v2_2
+  - first:
+      213: 4191155890645029567
+    second: Hamster_Golden_Idle_Walk_v2_3
+  - first:
+      213: -3377764193839428787
+    second: Hamster_Golden_Idle_Walk_v2_4
+  - first:
+      213: -2939339985725166384
+    second: Hamster_Golden_Idle_Walk_v2_5
+  - first:
+      213: 6104162952314015587
+    second: Hamster_Golden_Idle_Walk_v2_6
+  - first:
+      213: -1888886966024763006
+    second: Hamster_Golden_Idle_Walk_v2_7
+  - first:
+      213: -8377944541870796223
+    second: Hamster_Golden_Idle_Walk_v2_8
+  - first:
+      213: -8637286188700879729
+    second: Hamster_Golden_Idle_Walk_v2_9
+  - first:
+      213: -657310566857031202
+    second: Hamster_Golden_Idle_Walk_v2_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hamster_Golden_Idle_Walk_v2_0
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 564
+        width: 423
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9466b98fa789dd4a0800000000000000
+      internalID: -6566925027711949239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_Golden_Idle_Walk_v2_1
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 564
+        width: 433
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74464978f81d3b100800000000000000
+      internalID: 122672029254313031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_Golden_Idle_Walk_v2_2
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 883
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3618b6c1ee5199c0800000000000000
+      internalID: -3922249476668385732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_Golden_Idle_Walk_v2_3
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 847
+        width: 72
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2de2ca31af92a30800000000000000
+      internalID: 4191155890645029567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_Golden_Idle_Walk_v2_4
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 806
+        width: 93
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4bca23ac55cf11d0800000000000000
+      internalID: -3377764193839428787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_Golden_Idle_Walk_v2_5
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 564
+        width: 414
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcefb43bdd5537d0800000000000000
+      internalID: -2939339985725166384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_Golden_Idle_Walk_v2_6
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 564
+        width: 430
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fc6c72dd756b450800000000000000
+      internalID: 6104162952314015587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_Golden_Idle_Walk_v2_7
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 52
+        width: 423
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2898a39ef4359c5e0800000000000000
+      internalID: -1888886966024763006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_Golden_Idle_Walk_v2_8
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 52
+        width: 435
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1425ed1d3df8bbb80800000000000000
+      internalID: -8377944541870796223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_Golden_Idle_Walk_v2_9
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 52
+        width: 437
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84b81349f1322880800000000000000
+      internalID: -8637286188700879729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hamster_Golden_Idle_Walk_v2_10
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 52
+        width: 439
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed14063a583c0e6f0800000000000000
+      internalID: -657310566857031202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hamster_Golden_Idle_Walk_v2_0: -6566925027711949239
+      Hamster_Golden_Idle_Walk_v2_1: 122672029254313031
+      Hamster_Golden_Idle_Walk_v2_10: -657310566857031202
+      Hamster_Golden_Idle_Walk_v2_2: -3922249476668385732
+      Hamster_Golden_Idle_Walk_v2_3: 4191155890645029567
+      Hamster_Golden_Idle_Walk_v2_4: -3377764193839428787
+      Hamster_Golden_Idle_Walk_v2_5: -2939339985725166384
+      Hamster_Golden_Idle_Walk_v2_6: 6104162952314015587
+      Hamster_Golden_Idle_Walk_v2_7: -1888886966024763006
+      Hamster_Golden_Idle_Walk_v2_8: -8377944541870796223
+      Hamster_Golden_Idle_Walk_v2_9: -8637286188700879729
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

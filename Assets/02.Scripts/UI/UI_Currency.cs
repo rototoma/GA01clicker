@@ -22,7 +22,7 @@ public class UI_Currency : MonoBehaviour
 
     private void Refresh()
     {
-        _goldText.SetText($"{GameManager.Instance.Gold:N0}");
+        _goldText.SetText(GameManager.Instance.Gold.ToFormattedString());
         _gemText.SetText($"{GameManager.Instance.Gem:N0}");
     }
 }
