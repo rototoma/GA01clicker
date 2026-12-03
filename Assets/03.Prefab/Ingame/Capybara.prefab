@@ -272,10 +272,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenShakeFeedback
   _shakeTarget: {fileID: 8302042093286026722}
-  _shakeDuration: 0.2
-  _shakeStrength: 0.3
-  _shakeVibrato: 20
-  _shakeRandomness: 90
+  _shakeDuration: 0.15
+  _shakeStrength: 0.1
+  _shakeVibrato: 7
+  _shakeRandomness: 60
 --- !u!1 &5172437073193110396
 GameObject:
   m_ObjectHideFlags: 0

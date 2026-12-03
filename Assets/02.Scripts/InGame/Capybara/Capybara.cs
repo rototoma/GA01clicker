@@ -25,7 +25,7 @@ public class Capybara : MonoBehaviour
         // 움찔과 번쩍임 연출을 재생한다.
         foreach (var feedback in _feedbacks)
         {
-            feedback.Play();
+            feedback.Play(clickInfo);
         }
     }
 }

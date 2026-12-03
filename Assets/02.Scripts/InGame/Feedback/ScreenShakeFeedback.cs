@@ -28,7 +28,7 @@ public class ScreenShakeFeedback : MonoBehaviour, IFeedback
         _originalLocalPosition = _shakeTarget.localPosition;
     }
 
-    public void Play()
+    public void Play(ClickInfo clickInfo)
     {
         if (_shakeTarget == null) return;
 
