@@ -29,7 +29,7 @@ public class Clicker : MonoBehaviour
         {
             ClickInfo clickInfo = new ClickInfo
             {
-                Damage = GameManager.Instance.ClickPower,
+                Damage = UpgradeManager.Instance.ClickPower,
                 HitPosition = worldPosition,
                 ClickType = ClickType.Manual,
             };

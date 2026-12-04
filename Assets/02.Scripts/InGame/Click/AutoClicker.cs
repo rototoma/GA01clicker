@@ -24,7 +24,7 @@ public class AutoClicker : MonoBehaviour
             _elapsed = 0f;
             ClickInfo clickInfo = new ClickInfo
             {
-                Damage = GameManager.Instance.AutoPower,
+                Damage = UpgradeManager.Instance.AutoPower,
                 HitPosition = _capybara.transform.position,
                 ClickType = ClickType.Auto,
             };

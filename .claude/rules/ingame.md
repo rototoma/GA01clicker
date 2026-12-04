@@ -7,7 +7,7 @@
 - `InGame/Click/`: `Clicker`(수동 클릭 입력), `AutoClicker`(자동 클릭), `ClickInfo`(클릭 정보 구조체와 `ClickType`), `ClickEffectSpawner`(클릭 위치 이펙트)
 - `InGame/Capybara/`: `Capybara`(맞는 대상)
 - `InGame/Feedback/`: `IFeedback`과 이를 구현하는 연출 컴포넌트
-- 공용 코드는 인게임 밖에 있다: `OutGame/GameManager`(재화·클릭력), `Core/Number/NumberExtension`(숫자 줄임 표기), `UI/UI_Currency`
+- 공용 코드는 인게임 밖에 있다: `OutGame/Manager/CurrencyManager`(재화), `OutGame/Upgrade/Manager/UpgradeManager`(클릭력·자동 클릭력), `Core/Number/NumberExtension`(숫자 줄임 표기), `UI/UI_Currency`
 
 ## 클릭 흐름
 

@@ -7,7 +7,17 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
 {
     [SerializeField] private UpgradeSpecTableSO _specTable;
 
+    [Header("기본 대미지 (업그레이드 전)")]
+    [SerializeField] private double _baseClickPower = 1;
+    [SerializeField] private double _baseAutoPower = 1;
+
     private readonly Dictionary<UpgradeType, Upgrade> _upgrades = new Dictionary<UpgradeType, Upgrade>();
+
+    // 수동 클릭 대미지 = (기본 + 클릭 고정) × (1 + 클릭 퍼센트) × (1 + 전체 퍼센트)
+    public double ClickPower => Calculate(_baseClickPower, UpgradeType.ClickFlat, UpgradeType.ClickPercent);
+
+    // 자동 클릭 대미지 = (기본 + 자동 고정) × (1 + 자동 퍼센트) × (1 + 전체 퍼센트)
+    public double AutoPower => Calculate(_baseAutoPower, UpgradeType.AutoFlat, UpgradeType.AutoPercent);
 
     // 레벨이 오른 Upgrade를 넘긴다.
     public event Action<Upgrade> OnUpgradeChanged;
@@ -58,6 +68,14 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
             throw new InvalidOperationException(
                 $"UpgradeManager: 테이블에는 업그레이드 종류가 한 번씩 있어야 합니다. 빠진 종류: [{string.Join(", ", missing)}], 겹친 종류: [{string.Join(", ", duplicated)}]");
         }
+    }
+
+    private double Calculate(double basePower, UpgradeType flat, UpgradeType percent)
+    {
+        double flatBonus = Get(flat).Effect;
+        double percentBonus = Get(percent).Effect;
+        double allBonus = Get(UpgradeType.AllPercent).Effect;
+        return (basePower + flatBonus) * (1 + percentBonus) * (1 + allBonus);
     }
 
     public Upgrade Get(UpgradeType type)
