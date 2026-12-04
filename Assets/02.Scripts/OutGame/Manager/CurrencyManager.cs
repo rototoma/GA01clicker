@@ -1,21 +1,14 @@
 using System;
 using UnityEngine;
 
-public class GameManager : SingletonBehaviour<GameManager>
+public class CurrencyManager : SingletonBehaviour<CurrencyManager>
 {
     public event Action OnCurrencyChanged;
-
-    [SerializeField] private double _clickPower = 1f;
-    [SerializeField] private double _autoPower = 1f;
-
     private double _gold;
     private double _gem;
 
     public double Gold => _gold;
     public double Gem => _gem;
-
-    public double ClickPower => _clickPower;
-    public double AutoPower => _autoPower;
 
     private protected void Awake()
     {

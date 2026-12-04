@@ -8,21 +8,21 @@ public class UI_Currency : MonoBehaviour
 
     private void OnEnable()
     {
-        GameManager.Instance.OnCurrencyChanged += Refresh;
+        CurrencyManager.Instance.OnCurrencyChanged += Refresh;
         Refresh();
     }
 
     private void OnDisable()
     {
-        if (GameManager.Instance != null)
+        if (CurrencyManager.Instance != null)
         {
-            GameManager.Instance.OnCurrencyChanged -= Refresh;
+            CurrencyManager.Instance.OnCurrencyChanged -= Refresh;
         }
     }
 
     private void Refresh()
     {
-        _goldText.SetText(GameManager.Instance.Gold.ToFormattedString());
-        _gemText.SetText($"{GameManager.Instance.Gem:N0}");
+        _goldText.SetText(CurrencyManager.Instance.Gold.ToFormattedString());
+        _gemText.SetText($"{CurrencyManager.Instance.Gem:N0}");
     }
 }
