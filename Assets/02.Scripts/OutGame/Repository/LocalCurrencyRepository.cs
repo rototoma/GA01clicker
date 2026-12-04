@@ -1,7 +1,7 @@
 using System.Globalization;
 using UnityEngine;
 
-public class PlayerPrefsCurrencyRepository : ICurrencyRepository
+public class LocalCurrencyRepository : ICurrencyRepository
 {
     private const string KeyPrefix = "Currency_";
 
@@ -22,7 +22,7 @@ public class PlayerPrefsCurrencyRepository : ICurrencyRepository
             return balance;
         }
 
-        Debug.LogError($"PlayerPrefsCurrencyRepository: 저장된 값을 읽을 수 없습니다. (type: {type}, value: {saved})");
+        Debug.LogError($"LocalCurrencyRepository: 저장된 값을 읽을 수 없습니다. (type: {type}, value: {saved})");
         return 0;
     }
 
