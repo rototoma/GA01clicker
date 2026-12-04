@@ -1,0 +1,82 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+// 업그레이드 레벨을 관리한다. 재화를 빼는 구매와 저장은 아직 하지 않는다.
+public class UpgradeManager : SingletonBehaviour<UpgradeManager>
+{
+    [SerializeField] private UpgradeSpecTableSO _specTable;
+
+    private readonly Dictionary<UpgradeType, Upgrade> _upgrades = new Dictionary<UpgradeType, Upgrade>();
+
+    // 레벨이 오른 Upgrade를 넘긴다.
+    public event Action<Upgrade> OnUpgradeChanged;
+
+    protected override void Awake()
+    {
+        base.Awake();
+        if (Instance != this) return;
+
+        CreateUpgrades();
+    }
+
+    private void CreateUpgrades()
+    {
+        if (_specTable == null)
+        {
+            throw new InvalidOperationException("UpgradeManager: UpgradeSpecTableSO가 연결되어 있지 않습니다.");
+        }
+
+        _upgrades.Clear();
+        List<UpgradeType> duplicated = new List<UpgradeType>();
+        for (int i = 0; i < _specTable.Specs.Count; i++)
+        {
+            UpgradeSpec spec = _specTable.Specs[i];
+            if (spec == null)
+            {
+                throw new InvalidOperationException($"UpgradeManager: 테이블의 {i}번째 줄이 비어 있습니다.");
+            }
+
+            Upgrade upgrade = new Upgrade(spec);
+            if (!_upgrades.TryAdd(upgrade.Type, upgrade) && !duplicated.Contains(upgrade.Type))
+            {
+                duplicated.Add(upgrade.Type);
+            }
+        }
+
+        List<UpgradeType> missing = new List<UpgradeType>();
+        foreach (UpgradeType type in Enum.GetValues(typeof(UpgradeType)))
+        {
+            if (!_upgrades.ContainsKey(type))
+            {
+                missing.Add(type);
+            }
+        }
+
+        if (missing.Count > 0 || duplicated.Count > 0)
+        {
+            throw new InvalidOperationException(
+                $"UpgradeManager: 테이블에는 업그레이드 종류가 한 번씩 있어야 합니다. 빠진 종류: [{string.Join(", ", missing)}], 겹친 종류: [{string.Join(", ", duplicated)}]");
+        }
+    }
+
+    public Upgrade Get(UpgradeType type)
+    {
+        if (!_upgrades.TryGetValue(type, out Upgrade upgrade))
+        {
+            throw new ArgumentOutOfRangeException(nameof(type), type, "사용할 수 없는 업그레이드 종류입니다.");
+        }
+
+        return upgrade;
+    }
+
+    // 레벨만 올린다. 최대 레벨이면 false. 재화는 건드리지 않는다.
+    public bool TryLevelUp(UpgradeType type)
+    {
+        Upgrade upgrade = Get(type);
+        if (!upgrade.TryLevelUp()) return false;
+
+        OnUpgradeChanged?.Invoke(upgrade);
+        return true;
+    }
+}
