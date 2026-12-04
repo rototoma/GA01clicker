@@ -20,7 +20,7 @@ public class Capybara : MonoBehaviour
         }
 
         // 대미지만큼 골드를 올린다.
-        CurrencyManager.Instance.AddGold(clickInfo.Damage);
+        CurrencyManager.Instance.Add(CurrencyType.Gold, clickInfo.Damage);
 
         // 움찔과 번쩍임 연출을 재생한다.
         foreach (var feedback in _feedbacks)

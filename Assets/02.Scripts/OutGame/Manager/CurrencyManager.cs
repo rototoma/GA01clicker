@@ -4,67 +4,57 @@ using UnityEngine;
 public class CurrencyManager : SingletonBehaviour<CurrencyManager>
 {
     public event Action OnCurrencyChanged;
-    private double _gold;
-    private double _gem;
 
-    public double Gold => _gold;
-    public double Gem => _gem;
+    // 인덱스 = (int)CurrencyType. 재화 종류가 늘어도 배열 크기가 자동으로 맞춰진다.
+    private readonly double[] _amounts = new double[Enum.GetValues(typeof(CurrencyType)).Length];
+
+    public double Gold => Get(CurrencyType.Gold);
+    public double Gem => Get(CurrencyType.Gem);
+
+    private ICurrencyRepository _repository;
 
     private protected void Awake()
     {
         base.Awake();
+        if (Instance != this) return;
+
+        _repository = new PlayerPrefsCurrencyRepository();
+        for (int i = 0; i < _amounts.Length; i++)
+        {
+            _amounts[i] = _repository.Load((CurrencyType)i);
+        }
     }
 
-    public void AddGold(double amount)
+    public double Get(CurrencyType type)
+    {
+        return _amounts[(int)type];
+    }
+
+    public void Add(CurrencyType type, double amount)
     {
         if (amount <= 0)
         {
-            Debug.LogError($"AddGold: 0 이하의 값은 추가할 수 없습니다. (amount: {amount})");
+            Debug.LogError($"Add({type}): 0 이하의 값은 추가할 수 없습니다. (amount: {amount})");
             return;
         }
 
-        _gold += amount;
+        _amounts[(int)type] += amount;
+        _repository.Save(type, _amounts[(int)type]);
         OnCurrencyChanged?.Invoke();
     }
 
-    public bool ConsumeGold(double amount)
+    public bool Consume(CurrencyType type, double amount)
     {
         if (amount <= 0)
         {
-            Debug.LogError($"ConsumeGold: 0 이하의 값은 소비할 수 없습니다. (amount: {amount})");
+            Debug.LogError($"Consume({type}): 0 이하의 값은 소비할 수 없습니다. (amount: {amount})");
             return false;
         }
 
-        if (_gold < amount) return false;
+        if (_amounts[(int)type] < amount) return false;
 
-        _gold -= amount;
-        OnCurrencyChanged?.Invoke();
-        return true;
-    }
-
-    public void AddGem(double amount)
-    {
-        if (amount <= 0)
-        {
-            Debug.LogError($"AddGem: 0 이하의 값은 추가할 수 없습니다. (amount: {amount})");
-            return;
-        }
-
-        _gem += amount;
-        OnCurrencyChanged?.Invoke();
-    }
-
-    public bool ConsumeGem(double amount)
-    {
-        if (amount <= 0)
-        {
-            Debug.LogError($"ConsumeGem: 0 이하의 값은 소비할 수 없습니다. (amount: {amount})");
-            return false;
-        }
-
-        if (_gem < amount) return false;
-
-        _gem -= amount;
+        _amounts[(int)type] -= amount;
+        _repository.Save(type, _amounts[(int)type]);
         OnCurrencyChanged?.Invoke();
         return true;
     }
