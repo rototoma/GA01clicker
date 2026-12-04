@@ -1,0 +1,136 @@
+{
+ "canvas": [
+  617,
+  539
+ ],
+ "draw_order_back_to_front": [
+  "body",
+  "foot_L",
+  "foot_M",
+  "foot_R",
+  "ear_L",
+  "ear_R",
+  "fx_lines"
+ ],
+ "stroke_width_px": 14.4,
+ "parts": {
+  "body": {
+   "offset": [
+    7,
+    120
+   ],
+   "size": [
+    601,
+    396
+   ],
+   "pivot_px": [
+    300.5,
+    396.0
+   ],
+   "pivot_unity": [
+    0.5,
+    0.0
+   ]
+  },
+  "foot_L": {
+   "offset": [
+    100,
+    466
+   ],
+   "size": [
+    81,
+    54
+   ],
+   "pivot_px": [
+    41.5,
+    19.5
+   ],
+   "pivot_unity": [
+    0.5123,
+    0.6389
+   ]
+  },
+  "foot_M": {
+   "offset": [
+    309,
+    487
+   ],
+   "size": [
+    80,
+    44
+   ],
+   "pivot_px": [
+    40.0,
+    14.5
+   ],
+   "pivot_unity": [
+    0.5,
+    0.6705
+   ]
+  },
+  "foot_R": {
+   "offset": [
+    484,
+    439
+   ],
+   "size": [
+    80,
+    64
+   ],
+   "pivot_px": [
+    40.0,
+    25.0
+   ],
+   "pivot_unity": [
+    0.5,
+    0.6094
+   ]
+  },
+  "ear_L": {
+   "offset": [
+    71,
+    91
+   ],
+   "size": [
+    167,
+    135
+   ],
+   "pivot_px": [
+    97.0,
+    93.5
+   ],
+   "pivot_unity": [
+    0.5808,
+    0.3074
+   ]
+  },
+  "ear_R": {
+   "offset": [
+    338,
+    82
+   ],
+   "size": [
+    176,
+    141
+   ],
+   "pivot_px": [
+    63.5,
+    96.5
+   ],
+   "pivot_unity": [
+    0.3608,
+    0.3156
+   ]
+  },
+  "fx_lines": {
+   "offset": [
+    45,
+    8
+   ],
+   "size": [
+    109,
+    85
+   ]
+  }
+ }
+}
