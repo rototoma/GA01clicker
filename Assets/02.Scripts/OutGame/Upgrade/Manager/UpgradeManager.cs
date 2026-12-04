@@ -70,6 +70,16 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         return upgrade;
     }
 
+    // 구매: 최대 레벨이거나 재화가 모자라면 아무것도 바꾸지 않고 false. 성공하면 재화를 빼고 레벨을 올린다.
+    public bool TryPurchase(UpgradeType type)
+    {
+        Upgrade upgrade = Get(type);
+        if (upgrade.IsMaxLevel) return false;
+        if (!CurrencyManager.Instance.Consume(upgrade.Cost)) return false;
+
+        return TryLevelUp(type);
+    }
+
     // 레벨만 올린다. 최대 레벨이면 false. 재화는 건드리지 않는다.
     public bool TryLevelUp(UpgradeType type)
     {
