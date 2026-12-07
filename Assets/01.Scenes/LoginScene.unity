@@ -546,6 +546,18 @@ PrefabInstance:
       propertyPath: m_TextStyleHashCode
       value: -1183493901
       objectReference: {fileID: 0}
+    - target: {fileID: 8372516479693379875, guid: ac6e99c0c38964b13a8a7c5c675781c2, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 850
+      objectReference: {fileID: 0}
+    - target: {fileID: 8372516479693379875, guid: ac6e99c0c38964b13a8a7c5c675781c2, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 271.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8372516479693379875, guid: ac6e99c0c38964b13a8a7c5c675781c2, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 8608573897569465813, guid: ac6e99c0c38964b13a8a7c5c675781c2, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
