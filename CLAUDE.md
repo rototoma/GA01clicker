@@ -4,6 +4,18 @@
 
 2D 모바일 클리커 게임을 만드는 개인 프로젝트이다. Unity 6.3(6000.3.22f1)과 C#을 사용한다.
 
+## 레이어드 아키텍처 (5계층)
+
+- 코드는 아래 5개 계층의 역할을 지켜서 작성한다. 새 클래스는 역할에 맞는 계층에 두고, 각 계층의 "담지 말아야 할 것"을 그 계층에 넣지 않는다.
+
+| 계층 | 역할 | 담는 것 | 담지 말아야 할 것 | 아이템 구매 예시 |
+| --- | --- | --- | --- | --- |
+| Presentation | 입력 받기, 결과 표시 | MonoBehaviour, UI 갱신, 이펙트 | 규칙, 저장 로직 | 구매 버튼 클릭, 골드 텍스트 갱신 |
+| UseCase | 플레이어의 한 행동을 처음부터 끝까지 진행 | 행동 단위 클래스, 호출 순서, 결과 반환 | 세부 규칙 계산, UI 코드 | `BuyItemUseCase.Execute()` |
+| Manager | 게임 중 유지되는 상태를 들고 여러 도메인 객체를 조율 | 인벤토리, 지갑 같은 현재 상태 보관, 상태 변경 이벤트, Repository 호출 | 화면 처리, 규칙 자체 | `InventoryManager`, `WalletManager` |
+| Domain | 게임 규칙과 데이터 | 엔티티, 값 객체, 규칙 검사 | `UnityEngine` 참조, 저장 방식 | `Wallet.TrySpend()`, `Item` |
+| Repository | 데이터 저장과 불러오기를 감춤 | 인터페이스와 구현 (Json, PlayerPrefs, 서버) | 게임 규칙 | `IInventoryRepository` |
+
 ## 인게임 코드 작업
 
 - 인게임 관련 코드(`Assets/02.Scripts/InGame/` 아래의 클릭, 카피바라, 피드백 연출 등)를 작성·수정할 때만 `.claude/rules/ingame.md`를 읽고 따른다.
