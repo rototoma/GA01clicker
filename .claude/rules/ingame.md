@@ -4,7 +4,7 @@
 
 ## 폴더 구조
 
-- `InGame/Click/`: `Clicker`(수동 클릭 입력), `AutoClicker`(자동 클릭), `ClickInfo`(클릭 정보 구조체와 `ClickType`), `ClickEffectSpawner`(클릭 위치 이펙트)
+- `InGame/Click/`: `Clicker`(수동 클릭 입력), `AutoClicker`(자동 클릭), `ClickInfo`(클릭 정보 구조체와 `ClickType`), `ClickEffectSpawner`(클릭 위치 이펙트), `BackgroundTouch`(-Bg- 터치 시 해바라기씨 지급, -Bg-에 부착), `SeedEffectSpawner`(터치 위치 씨앗 아이콘 연출·풀링, `BackgroundTouch` 이벤트 구독, 같은 오브젝트에 부착)
 - `InGame/Capybara/`: `Capybara`(맞는 대상)
 - `InGame/Feedback/`: `IFeedback`과 이를 구현하는 연출 컴포넌트
 - 공용 코드는 인게임 밖에 있다: `OutGame/Manager/CurrencyManager`(재화), `OutGame/Upgrade/Manager/UpgradeManager`(클릭력·자동 클릭력), `Core/Number/NumberExtension`(숫자 줄임 표기), `UI/UI_Currency`

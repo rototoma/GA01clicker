@@ -10,6 +10,7 @@ public class CurrencyManager : SingletonBehaviour<CurrencyManager>
 
     public double Gold => Get(CurrencyType.Gold);
     public double Gem => Get(CurrencyType.Gem);
+    public double SunflowerSeed => Get(CurrencyType.SunflowerSeed);
 
     private const float SaveInterval = 60f;
 

@@ -1,5 +1,6 @@
 public enum CurrencyType
 {
     Gold,
-    Gem
+    Gem,
+    SunflowerSeed
 }
