@@ -13,14 +13,14 @@
 
 1. `Clicker`가 포인터를 뗄 때 `Physics2D.OverlapPoint`로 `Capybara`를 찾아 `ClickInfo`를 만든다(`Damage = ClickPower`, `HitPosition = 클릭한 월드 좌표`, `ClickType.Manual`).
 2. `AutoClicker`가 일정 간격마다 `ClickInfo`를 만든다(`Damage = AutoPower`, `HitPosition = 카피바라 위치`, `ClickType.Auto`).
-3. `Capybara.Hit(ClickInfo)`가 대미지가 0 이하면 무시하고, 아니면 `GameManager.Instance.AddGold(clickInfo.Damage)`로 골드를 올린 뒤 모든 `IFeedback`에 `Play(clickInfo)`를 호출한다.
+3. `Capybara.Hit(ClickInfo)`가 대미지가 0 이하면 무시하고, 아니면 모든 `IFeedback`에 `Play(clickInfo)`를 호출한다.
 4. 피드백은 `Capybara.Awake`에서 `GetComponentsInChildren<IFeedback>()`로 한 번 모은다. 그래서 새 피드백은 `Capybara` 오브젝트나 그 자식(현재 `Capybara/Visual`)에 붙여야 재생된다.
 
 `Hit`에 값을 더 넘겨야 하면 매개변수를 늘리지 말고 `ClickInfo`에 필드를 추가한다.
 
 ## 데이터와 연출의 분리
 
-- 골드 등 게임 데이터는 `GameManager`만 바꾼다. `Capybara.Hit`이 데이터 변경과 연출 호출을 맡는다.
+- 재화 등 게임 데이터는 `CurrencyManager`만 바꾼다. 현재 카피바라 타격은 재화를 주지 않고, 해바라기씨는 `BackgroundTouch`가 지급한다.
 - 피드백(`IFeedback` 구현)은 연출만 한다. 게임 데이터를 바꾸지 않고, `Capybara`·`GameManager`·다른 피드백을 참조하지 않는다. 필요한 값은 `Play(ClickInfo)`로 받는다.
 - 클릭 위치 이펙트처럼 카피바라를 맞히는 것과 무관한 연출은 `IFeedback`이 아니라 별도 컴포넌트(`ClickEffectSpawner` 방식)로 만든다.
 

@@ -16,7 +16,7 @@ MonoBehaviour:
   - _type: 0
     _displayName: "클릭 강화"
     _descriptionFormat: "클릭 대미지 +{0}"
-    _costCurrencyType: 0
+    _costCurrencyType: 1
     _baseCost: 10
     _costGrowthRate: 1.15
     _effectPerLevel: 1
@@ -24,7 +24,7 @@ MonoBehaviour:
   - _type: 1
     _displayName: "클릭 증폭"
     _descriptionFormat: "클릭 대미지 +{0:P0}"
-    _costCurrencyType: 0
+    _costCurrencyType: 1
     _baseCost: 100
     _costGrowthRate: 1.25
     _effectPerLevel: 0.05
@@ -32,7 +32,7 @@ MonoBehaviour:
   - _type: 2
     _displayName: "자동 강화"
     _descriptionFormat: "자동 클릭 대미지 +{0}"
-    _costCurrencyType: 0
+    _costCurrencyType: 1
     _baseCost: 50
     _costGrowthRate: 1.15
     _effectPerLevel: 1
@@ -40,7 +40,7 @@ MonoBehaviour:
   - _type: 3
     _displayName: "자동 증폭"
     _descriptionFormat: "자동 클릭 대미지 +{0:P0}"
-    _costCurrencyType: 0
+    _costCurrencyType: 1
     _baseCost: 200
     _costGrowthRate: 1.25
     _effectPerLevel: 0.05
@@ -48,7 +48,7 @@ MonoBehaviour:
   - _type: 4
     _displayName: "만능 증폭"
     _descriptionFormat: "모든 대미지 +{0:P0}"
-    _costCurrencyType: 1
+    _costCurrencyType: 0
     _baseCost: 5
     _costGrowthRate: 1.3
     _effectPerLevel: 0.02

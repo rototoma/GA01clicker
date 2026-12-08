@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// 클릭으로 맞는 카피바라. 맞으면 대미지만큼 골드를 올리고, 움찔하며 빨갛게 번쩍인다.
+// 클릭으로 맞는 카피바라. 맞으면 움찔하며 빨갛게 번쩍인다.
 public class Capybara : MonoBehaviour
 {
     private IFeedback[] _feedbacks;
@@ -18,9 +18,6 @@ public class Capybara : MonoBehaviour
         {
             return;
         }
-
-        // 대미지만큼 골드를 올린다.
-        CurrencyManager.Instance.Add(CurrencyType.Gold, clickInfo.Damage);
 
         // 움찔과 번쩍임 연출을 재생한다.
         foreach (var feedback in _feedbacks)

@@ -8,7 +8,6 @@ public class CurrencyManager : SingletonBehaviour<CurrencyManager>
     // 인덱스 = (int)CurrencyType. 재화 종류가 늘어도 배열 크기가 자동으로 맞춰진다.
     private readonly Currency[] _balances = CreateEmptyBalances();
 
-    public double Gold => Get(CurrencyType.Gold);
     public double Gem => Get(CurrencyType.Gem);
     public double SunflowerSeed => Get(CurrencyType.SunflowerSeed);
 

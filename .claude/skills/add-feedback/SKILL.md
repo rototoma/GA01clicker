@@ -32,7 +32,7 @@ description: IFeedback을 구현하는 새 피드백 컴포넌트(<이름>Feedba
 
 - `public class <이름>Feedback : MonoBehaviour, IFeedback`로 선언한다. 파일명과 클래스명이 같아야 한다.
 - 재생 메서드는 `public void Play(ClickInfo clickInfo)`로 구현한다. 값이 필요 없는 연출도 시그니처는 그대로 둔다.
-- 재생 메서드는 연출만 한다. 골드나 게임 데이터를 바꾸지 않는다. 다른 피드백, `Capybara`, `GameManager`를 참조하지 않는다.
+- 재생 메서드는 연출만 한다. 재화나 게임 데이터를 바꾸지 않는다. 다른 피드백, `Capybara`, `GameManager`를 참조하지 않는다.
 - 조절값은 기본값을 둔 `[SerializeField] private` 필드로 둔다. `[Header]`로 묶는다.
 - 고정된 참조는 `Awake`에서 한 번만 찾고 필드에 저장한다. 재생할 때마다 찾지 않는다.
 - 같은 대상에 Tween을 다시 시작하면 이전 Tween을 `DOKill()`로 끊고, 기억해 둔 기준값(원래 크기·색·위치)으로 되돌린 뒤 시작한다.

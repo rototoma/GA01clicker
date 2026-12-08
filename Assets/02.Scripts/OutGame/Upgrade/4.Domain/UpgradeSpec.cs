@@ -8,7 +8,7 @@ public class UpgradeSpec
 {
     [SerializeField] private UpgradeType _type;
     [SerializeField] private string _displayName;
-    [Tooltip("효과 설명 형식. 예: 클릭당 골드 +{0}")]
+    [Tooltip("효과 설명 형식. 예: 클릭 대미지 +{0}")]
     [SerializeField] private string _descriptionFormat;
 
     [Header("비용")]
