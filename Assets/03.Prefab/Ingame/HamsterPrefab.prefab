@@ -101,6 +101,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5281986333464181020}
   - component: {fileID: 7561429036021564058}
+  - component: {fileID: 2149328868319170749}
   m_Layer: 0
   m_Name: HamsterPrefab
   m_TagString: Untagged
@@ -183,3 +184,55 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2149328868319170749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5155683731366025976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: acc86843177449c78edb74b779cc3cfa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hamster
+  _moveArea:
+    serializedVersion: 2
+    x: -2
+    y: -1
+    width: 4
+    height: 2
+  _walkSpeed: 0.5
+  _arriveDistance: 0.02
+  _spriteFacesRight: 1
+  _foodPoint: {fileID: 0}
+  _wheelPoint: {fileID: 0}
+  _settings:
+  - _type: 0
+    _minDuration: 1
+    _maxDuration: 3
+    _weight: 3
+  - _type: 1
+    _minDuration: 5
+    _maxDuration: 10
+    _weight: 1
+  - _type: 2
+    _minDuration: 0
+    _maxDuration: 0
+    _weight: 4
+  - _type: 3
+    _minDuration: 3
+    _maxDuration: 5
+    _weight: 0.5
+  - _type: 4
+    _minDuration: 2
+    _maxDuration: 4
+    _weight: 2
+  - _type: 5
+    _minDuration: 4
+    _maxDuration: 8
+    _weight: 1.5
+  - _type: 6
+    _minDuration: 2
+    _maxDuration: 4
+    _weight: 2
