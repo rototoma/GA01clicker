@@ -31,8 +31,7 @@ argument-hint: <기능 이름>
 
 ## 잘 된 예
 
-- **출석**: `Docs/features/attendance/` — 세 문서의 분량, 말투, 형식의 기준으로 삼는다.
-- 위 폴더가 없으면 `Docs/features/quest/`를 참고한다. 퀘스트는 이 스킬을 만들기 전에 같은 흐름으로 만든 문서라 파일 이름이 다르다(`spec.md` = `spec-fixed.md`, `adr-001-quest-structure.md` = `adr.md`).
+- **퀘스트**: `Docs/features/quest/` — 세 문서의 분량, 말투, 형식의 기준으로 삼는다.
 
 ---
 
@@ -148,9 +147,6 @@ argument-hint: <기능 이름>
 
 ## ADR-1. [결정 제목]
 - 상태: 제안
-
-### Context
-[이 결정이 필요한 이유. 관련 스펙 규칙 번호, 따라야 할 기존 구조와 지침]
 
 ### Decision
 [무엇을 어떻게 하기로 했는지]
