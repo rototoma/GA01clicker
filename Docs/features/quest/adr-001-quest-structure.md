@@ -26,7 +26,7 @@
 
 ## 2. 결정
 
-업그레이드와 같은 모양의 5계층 구조로 만들고, 아래 6가지를 핵심 결정으로 한다.
+업그레이드와 같은 모양의 5계층 구조로 만들고, 아래 7가지를 핵심 결정으로 한다.
 
 ### 2.1 전체 구조
 
@@ -79,11 +79,12 @@ ReportQuestProgressUseCase.Execute(QuestGoalType type, long amount = 1)
 - `AlwaysUnlockedCondition`(없음), `PrerequisiteClaimedCondition`(선행 퀘스트 수령)
 - `QuestSpec`의 해금 타입·인자로 조건 객체를 만드는 생성 함수가 한 곳에 있다.
 - `QuestManager`는 수령이 성공할 때마다 잠긴 퀘스트의 조건을 다시 검사하고, 통과하면 해금(진행도 0, R16)하고 저장한다. 한 번 해금되면 다시 잠그지 않는다(R17).
+- 수령 이력은 따로 저장하지 않는다. 나중에 추가하는 퀘스트는 해금 조건 "없음"만 쓰므로(스펙 전제 조건), 예전에 받은 선행 퀘스트를 다시 확인할 일이 없다.
 
 ### 2.5 일일 초기화: 서버 시간 제공자 + 순수 날짜 계산
 
 - `IServerTimeProvider`(Repository)가 서버 기준 현재 UTC 시각을 준다. 로그인 시 서버 시각과 기기 경과 시간(`Time.realtimeSinceStartup` 같은 단조 증가 시계)의 차이를 한 번 맞춰 두고 그 뒤로는 계산한다. 기기 시계를 바꿔도 영향이 없다(R26).
-- `QuestDay`(Domain, 순수 C#)가 "서버 UTC 시각 + 현지 시간대 오프셋 → 날짜 키"와 "다음 자정까지 남은 시간"을 계산한다(R25, R38).
+- `QuestDay`(Domain, 순수 C#)가 "서버 UTC 시각 + 기기 시간대 오프셋 → 날짜 키"와 "다음 자정까지 남은 시간"을 계산한다(R25, R38).
 - `QuestManager`가 1초마다 날짜 키를 비교해, 저장된 마지막 초기화 날짜와 다르면 즉시 초기화하고 `OnDailyReset` 이벤트를 낸다(R27~R29). 받지 않은 보상은 그대로 버린다(R28).
 
 ### 2.6 수령: UseCase가 흐름을, 서버가 판정을 맡는다
@@ -97,6 +98,7 @@ ClaimQuestRewardUseCase.ExecuteAsync(questId)
   3-실패(그 외): 수령 가능으로 되돌림 + "보상을 받지 못했습니다" 결과 반환 (R24)
 ```
 
+- 수령 요청은 한 번에 하나만 진행한다. 단일 수령이든 모두 받기든 응답을 기다리는 동안에는 다른 수령 요청을 받지 않는다(R21).
 - `ClaimAllQuestRewardsUseCase`는 수령 가능한 퀘스트 전부를 **요청 한 번**으로 보내고, 결과를 전부 반영하거나 전부 되돌린다(R22, R23).
 - UseCase는 화면을 모른다. 성공/실패 종류와 받은 재화 합계(재화 종류별, R48)를 결과 값으로 돌려주고, 안내 문구와 연출은 Presentation이 고른다.
 
@@ -104,7 +106,7 @@ ClaimQuestRewardUseCase.ExecuteAsync(questId)
 
 - `QuestManager` 이벤트: `OnQuestChanged`(진행도·상태 변경), `OnQuestCompleted`(완료 순간), `OnQuestUnlocked`, `OnDailyReset`, `OnClaimableCountChanged`
 - `UI_QuestButton`: 수령 가능 수로 RedDot을 켜고 끈다(R33, R34). `OnQuestCompleted`가 같은 프레임 근처에 여러 번 오면 강조 연출을 한 번만 재생한다(R35, R36).
-- `UI_QuestPopup`: 열 때만 `QuestOrder`(Domain의 정렬 규칙)로 정렬하고(R39), 열려 있는 동안은 아이템 자리를 유지한 채 표시만 갱신한다(R40). `OnDailyReset`이면 목록을 새로 그린다.
+- `UI_QuestPopup`: 열 때만 `QuestOrder`(Domain의 정렬 규칙)로 정렬하고(R39), 열려 있는 동안은 아이템 자리를 유지한 채 표시만 갱신한다(R40). `OnDailyReset`이면 목록을 새로 그린다. 열려 있는 동안 `OnQuestUnlocked`가 오면 그 퀘스트를 목록 가장 위에 추가한다.
 - `UI_QuestItem`: 이름 문구 틀(R43)과 목표 타입별 아이콘, 재화 아이콘(R44)은 화면에만 필요한 값이므로 UI 쪽 설정 에셋(목표 타입 → 문구 틀·아이콘)에 둔다.
 
 ### 2.8 저장
@@ -159,5 +161,4 @@ ClaimQuestRewardUseCase.ExecuteAsync(questId)
 
 - `Capybara`에 "맞았을 때" 이벤트 추가, 햄스터 탭 기능과 이벤트 추가(인게임 작업, `ingame.md` 지침 적용)
 - 서버 API가 정해지면 `IQuestRewardService`·`IServerTimeProvider` 서버 구현 작성, 재화의 기준(로컬/서버) 정리
-- 현지 시간대 오프셋을 기기에서 받을지 서버 계정 정보에서 받을지 결정(스펙 R31은 기기 시간대 변경을 허용)
 - 스펙의 미결 사항(R35 강조 연출 방식, R47 재화 표시 가림)은 Presentation 안에서 해결되며 이 구조에 영향을 주지 않는다.
