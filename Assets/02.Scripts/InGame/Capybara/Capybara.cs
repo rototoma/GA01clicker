@@ -1,9 +1,13 @@
+using System;
 using UnityEngine;
 
 // 클릭으로 맞는 카피바라. 맞으면 움찔하며 빨갛게 번쩍인다.
 public class Capybara : MonoBehaviour
 {
     private IFeedback[] _feedbacks;
+
+    // 실제로 맞았을 때(대미지가 0보다 클 때) 클릭 정보를 알린다. 수동·자동 구분은 ClickInfo.ClickType으로 한다.
+    public event Action<ClickInfo> OnHit;
 
     private void Awake()
     {
@@ -24,5 +28,7 @@ public class Capybara : MonoBehaviour
         {
             feedback.Play(clickInfo);
         }
+
+        OnHit?.Invoke(clickInfo);
     }
 }

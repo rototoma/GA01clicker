@@ -4,8 +4,8 @@
 
 ## 폴더 구조
 
-- `InGame/Click/`: `Clicker`(수동 클릭 입력), `AutoClicker`(자동 클릭), `ClickInfo`(클릭 정보 구조체와 `ClickType`), `ClickEffectSpawner`(클릭 위치 이펙트), `BackgroundTouch`(-Bg- 터치 시 해바라기씨 지급, -Bg-에 부착), `SeedEffectSpawner`(터치 위치 씨앗 아이콘 연출·풀링, `BackgroundTouch` 이벤트 구독, 같은 오브젝트에 부착)
-- `InGame/Capybara/`: `Capybara`(맞는 대상)
+- `InGame/Click/`: `Clicker`(수동 클릭 입력), `AutoClicker`(자동 클릭), `ClickInfo`(클릭 정보 구조체와 `ClickType`), `ClickEffectSpawner`(클릭 위치 이펙트), `BackgroundTouch`(-Bg- 터치 시 해바라기씨 지급, -Bg-에 부착. UI 위 터치와 다른 콜라이더가 겹친 자리의 터치는 배경 터치로 세지 않는다), `SeedEffectSpawner`(터치 위치 씨앗 아이콘 연출·풀링, `BackgroundTouch` 이벤트 구독, 같은 오브젝트에 부착)
+- `InGame/Capybara/`: `Capybara`(맞는 대상. 실제로 맞으면 `OnHit(ClickInfo)` 이벤트를 낸다)
 - `InGame/Feedback/`: `IFeedback`과 이를 구현하는 연출 컴포넌트
 - 공용 코드는 인게임 밖에 있다: `OutGame/Manager/CurrencyManager`(재화), `OutGame/Upgrade/Manager/UpgradeManager`(클릭력·자동 클릭력), `Core/Number/NumberExtension`(숫자 줄임 표기), `UI/UI_Currency`
 
@@ -13,7 +13,7 @@
 
 1. `Clicker`가 포인터를 뗄 때 `Physics2D.OverlapPoint`로 `Capybara`를 찾아 `ClickInfo`를 만든다(`Damage = ClickPower`, `HitPosition = 클릭한 월드 좌표`, `ClickType.Manual`).
 2. `AutoClicker`가 일정 간격마다 `ClickInfo`를 만든다(`Damage = AutoPower`, `HitPosition = 카피바라 위치`, `ClickType.Auto`).
-3. `Capybara.Hit(ClickInfo)`가 대미지가 0 이하면 무시하고, 아니면 모든 `IFeedback`에 `Play(clickInfo)`를 호출한다.
+3. `Capybara.Hit(ClickInfo)`가 대미지가 0 이하면 무시하고, 아니면 모든 `IFeedback`에 `Play(clickInfo)`를 호출한 뒤 `OnHit`을 낸다. 퀘스트는 `QuestProgressReporter`(UI/Quest)가 이 이벤트와 `BackgroundTouch.OnTouched`를 구독해서 센다. 인게임 코드는 퀘스트를 참조하지 않는다.
 4. 피드백은 `Capybara.Awake`에서 `GetComponentsInChildren<IFeedback>()`로 한 번 모은다. 그래서 새 피드백은 `Capybara` 오브젝트나 그 자식(현재 `Capybara/Visual`)에 붙여야 재생된다.
 
 `Hit`에 값을 더 넘겨야 하면 매개변수를 늘리지 말고 `ClickInfo`에 필드를 추가한다.

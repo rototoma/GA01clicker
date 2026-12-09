@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f8118ac7dd60434a88587458f7d57aa, type: 3}
+  m_Name: QuestUIConfig
+  m_EditorClassIdentifier: Assembly-CSharp::QuestUIConfigSO
+  _goals:
+  - _type: 0
+    _nameFormat: "\uD654\uBA74 {N}\uD68C \uD0ED\uD558\uAE30"
+    _icon: {fileID: 8766244932832001790, guid: 2b666e5ec857ed147be8685bf4f06ce6, type: 3}
+  - _type: 1
+    _nameFormat: "\uCE74\uD53C\uBC14\uB77C {N}\uD68C \uD0ED\uD558\uAE30"
+    _icon: {fileID: 8206028164808918390, guid: 52805176f2be9d94c83d928001ca0c9c, type: 3}
+  - _type: 2
+    _nameFormat: "\uD584\uC2A4\uD130 {N}\uD68C \uD0ED\uD558\uAE30"
+    _icon: {fileID: 21300000, guid: cccc008964f15254fabe96285ba4c70d, type: 3}
+  _currencies:
+  - _type: 0
+    _icon: {fileID: -4874373794598531011, guid: 2e5bc9507a9deba4cb7d2d31c66fa7c1, type: 3}
+  - _type: 1
+    _icon: {fileID: -6564476731476740805, guid: 6bc02356e25522e4087d81bd17df90e8, type: 3}
