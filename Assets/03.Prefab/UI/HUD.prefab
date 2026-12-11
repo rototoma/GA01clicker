@@ -425,7 +425,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &8331366274667780579
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1252,8 +1252,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a221f0ae8cb3bbc459a2cf0e0a7f87e2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UI_Currency
-  _goldText: {fileID: 8782942177595095465}
   _gemText: {fileID: 7359785119719825122}
+  _seedText: {fileID: 0}
 --- !u!1 &8323562848965496996
 GameObject:
   m_ObjectHideFlags: 0
@@ -1594,6 +1594,10 @@ PrefabInstance:
       propertyPath: m_TextStyleHashCode
       value: -1183493901
       objectReference: {fileID: 0}
+    - target: {fileID: 7351902468130045511, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
+      propertyPath: _type
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7846423668614430561, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
       propertyPath: m_text
       value: "\uD074\uB9AD \uB370\uBBF8\uC9C0 0%"
@@ -1629,10 +1633,6 @@ PrefabInstance:
     - target: {fileID: 8831602461785373084, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
       propertyPath: m_TextStyleHashCode
       value: -1183493901
-      objectReference: {fileID: 0}
-    - target: {fileID: 7351902468130045511, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
-      propertyPath: _type
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1812,6 +1812,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: 960306959e33dce479ea7d58dd3fa38d, type: 3}
+    - target: {fileID: 7351902468130045511, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
+      propertyPath: _type
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 7846423668614430561, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
       propertyPath: m_text
       value: "\uC624\uB9AC \uCE5C\uAD6C \uB370\uBBF8\uC9C0 0"
@@ -1847,10 +1851,6 @@ PrefabInstance:
     - target: {fileID: 8831602461785373084, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
       propertyPath: m_TextStyleHashCode
       value: -1183493901
-      objectReference: {fileID: 0}
-    - target: {fileID: 7351902468130045511, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
-      propertyPath: _type
-      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2030,6 +2030,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: a8c2d7ddd553aae4e8ff77679a7d4065, type: 3}
+    - target: {fileID: 7351902468130045511, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
+      propertyPath: _type
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 7846423668614430561, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
       propertyPath: m_text
       value: "\uC624\uB9AC \uCE5C\uAD6C \uB370\uBBF8\uC9C0 0%"
@@ -2065,10 +2069,6 @@ PrefabInstance:
     - target: {fileID: 8831602461785373084, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
       propertyPath: m_TextStyleHashCode
       value: -1183493901
-      objectReference: {fileID: 0}
-    - target: {fileID: 7351902468130045511, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
-      propertyPath: _type
-      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2248,6 +2248,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: 3fb4c000bc688e24f84d64d065b68191, type: 3}
+    - target: {fileID: 7351902468130045511, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
+      propertyPath: _type
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7846423668614430561, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
       propertyPath: m_text
       value: "\uD074\uB9AD \uB370\uBBF8\uC9C0 0"
@@ -2283,10 +2287,6 @@ PrefabInstance:
     - target: {fileID: 8831602461785373084, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
       propertyPath: m_TextStyleHashCode
       value: -1183493901
-      objectReference: {fileID: 0}
-    - target: {fileID: 7351902468130045511, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
-      propertyPath: _type
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2470,6 +2470,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: eb46eede900d22f41a88c2a6c2b42730, type: 3}
+    - target: {fileID: 7351902468130045511, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
+      propertyPath: _type
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 7846423668614430561, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
       propertyPath: m_text
       value: "\uBAA8\uB4E0 \uB370\uBBF8\uC9C0 0%"
@@ -2505,10 +2509,6 @@ PrefabInstance:
     - target: {fileID: 8831602461785373084, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
       propertyPath: m_TextStyleHashCode
       value: -1183493901
-      objectReference: {fileID: 0}
-    - target: {fileID: 7351902468130045511, guid: cd848b2560ddf4c90a5e3554cc60e012, type: 3}
-      propertyPath: _type
-      value: 4
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
